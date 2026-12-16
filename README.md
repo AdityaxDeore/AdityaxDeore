@@ -1,156 +1,51 @@
 <div align="center">
-  <img src="assets/banner.png" width="100%" alt="Aditya Deore Banner" />
+  <img src="assets/banner.png" width="100%" alt="Aditya Deore" />
 </div>
 
-<br/>
+# Aditya Deore
+
+B.Tech IT student at PCCOE, Pune (2024–2028). I build full-stack web apps and work on AI/ML — mostly Python and TypeScript, React on the frontend, FastAPI/Node on the backend.
+
+Open source is where I spend most of my time right now: **52 merged pull requests across 27 upstream repositories**, and counting.
+
+## Currently
+
+Contributing through four winter open-source programs:
+
+- **KWoC** (Kharagpur Winter of Code) — coding till 15 Jan 2027
+- **WOCS** (Winter of Code Social) — coding till 31 Jan 2027
+- **SWoC** (Social Winter of Code, Season 7) — 1 Jan to 30 Mar 2027
+- **ECWoC** (Elite Coders Winter of Code 2027) — contribution from 16 Jan 2027
+
+Also: Technical Head at MLSC PCCOE, Web Development Associate with ITSA Webmasters, and lead developer on GatiGo, a women-first ride-hailing platform for the Kolhapur MIDC region.
+
+## Selected work
+
+- **[Clarity](https://github.com/AdityaxDeore/Clarity-Mental-Health-AI-assistance)** — student mental-wellbeing platform built for Smart India Hackathon 2025, where I led the team. Screening, confidential booking, peer support, SOS.
+- **[Code Campus](https://github.com/AdityaxDeore/Code-Campus)** — coding practice platform with guided hints and step-by-step explanations.
+- **[Brain Tumor Detection](https://github.com/AdityaxDeore/brain-tumor-detection)** — classical ML on 1,222 MRI scans; decision tree hit 97.14% held-out accuracy.
+- **[examforge](https://examforge-aditya-deores-projects-432fb748.vercel.app)** — teacher web app for classrooms and quizzes, Supabase + Vercel.
+
+## Stack
+
+**Languages:** Python, C++, JavaScript, TypeScript, Java, SQL, Dart
+**Web:** React, Next.js, Node.js, Express, FastAPI, Tailwind CSS, Vite
+**Mobile:** Flutter
+**ML/CV:** TensorFlow, Keras, PyTorch, scikit-learn, OpenCV, MediaPipe
+**Data:** PostgreSQL, MongoDB, Supabase
+**Tools:** Git, GitHub Actions, Docker, Linux
+
+## GitHub
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=60&lines=Hi,+I+am+Aditya+Deore;Machine+Learning+Developer;AI+Engineer;Full-Stack+Architect" alt="Typing SVG" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=AdityaxDeore&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" height="160" />
+  <img src="https://streak-stats.demolab.com?user=AdityaxDeore&hide_border=true&theme=transparent" alt="Contribution streak" height="160" />
 </div>
 
+## Links
 
-<hr/>
-<br/>
+- Portfolio: https://adityadeore.vercel.app
+- LinkedIn: https://www.linkedin.com/in/aditya-deore-3a725a263/
+- X: https://x.com/AdityaDeore2678
 
-<div align="center">
-  <br/>
-  <a href="https://adityadeore.vercel.app/">
-    <img src="portfolio-button.svg" width="450px" alt="Visit Portfolio Website" />
-  </a>
-  <br/><br/>
-</div>
-
-## <font color="#58a6ff">Professional Experience</font>
-
-* **<font color="#58a6ff">Associate Software Engineer</font>** | ITSA | Pune, India | Hybrid | May 2025 - Jan 2026
-
-<br/>
-
-* **<font color="#58a6ff">Artificial Intelligence Intern</font>** | Personify Health | Remote | Mar 2025 - May 2025
-
-## <font color="#58a6ff">Core Focus Areas</font>
-* **<font color="#58a6ff">AI & Machine Learning:</font>** Architecting autonomous agents, structured LLM integration pipelines, predictive analytics systems, and clinical image classification models.
-
-<br/>
-
-* **<font color="#58a6ff">Full-Stack Engineering:</font>** Developing responsive web applications, secure REST APIs, clean database schemas, and highly functional dashboard interfaces.
-
-<br/>
-
-* **<font color="#58a6ff">Product Execution:</font>** Transitioning ideas into deployment-ready tools with an emphasis on performance, robust architecture, and clear user experiences.
-
-<br/>
-<hr/>
-<br/>
-
-<div align="center">
-  <h2><font color="#58a6ff">Featured Projects</font></h2>
-  <p>Selected work across AI, learning platforms, healthcare ML, and creative tooling.</p>
-  <table width="100%" border="0" cellspacing="15">
-    <tr>
-      <td width="50%" align="center" style="border: 2px solid #1f6feb; border-radius: 12px; padding: 20px; background-color: #0d1117; vertical-align: top;">
-        <h3><a href="https://github.com/AdityaxDeore/Code-Campus" style="color:#58A6FF; text-decoration:none;">Code Campus</a></h3>
-        <p style="color: #c9d1d9;">AI-powered coding learning platform with guided hints and step-by-step explanations.</p>
-        <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/AI%20Learning-1f6feb?style=flat-square" alt="AI Learning" />
-      </td>
-      <td width="50%" align="center" style="border: 2px solid #1f6feb; border-radius: 12px; padding: 20px; background-color: #0d1117; vertical-align: top;">
-        <h3><a href="https://github.com/AdityaxDeore/Clarity-Mental-Health-AI-assistance" style="color:#58A6FF; text-decoration:none;">Clarity</a></h3>
-        <p style="color: #c9d1d9;">Digital mental-health platform with AI wellness support, mood tracking, and student-focused resources.</p>
-        <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Mental%20Health%20AI-1f6feb?style=flat-square" alt="Mental Health AI" />
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center" style="border: 2px solid #1f6feb; border-radius: 12px; padding: 20px; background-color: #0d1117; vertical-align: top;">
-        <h3><a href="https://github.com/AdityaxDeore/brain-tumor-detection" style="color:#58A6FF; text-decoration:none;">Brain Tumor Detection</a></h3>
-        <p style="color: #c9d1d9;">Machine-learning project for brain tumor detection and classification using medical imaging data.</p>
-        <img src="https://img.shields.io/badge/Jupyter-0d1117?style=flat-square&logo=jupyter" alt="Jupyter Notebook" />
-        <img src="https://img.shields.io/badge/Healthcare%20ML-1f6feb?style=flat-square" alt="Healthcare ML" />
-      </td>
-      <td width="50%" align="center" style="border: 2px solid #1f6feb; border-radius: 12px; padding: 20px; background-color: #0d1117; vertical-align: top;">
-        <h3><a href="https://github.com/AdityaxDeore/obamify" style="color:#58A6FF; text-decoration:none;">Obamify</a></h3>
-        <p style="color: #c9d1d9;">Creative image transformation tool that turns any image into an Obama-inspired result.</p>
-        <img src="https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust" alt="Rust" />
-        <img src="https://img.shields.io/badge/Image%20Tooling-1f6feb?style=flat-square" alt="Image Tooling" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br/>
-<hr/>
-<br/>
-
-<div align="center">
-  <h2><font color="#58a6ff">Contribution History</font></h2>
-  
-  <h3>2026</h3>
-  <img src="assets/contributions_2026.svg" alt="AdityaxDeore's 2026 GitHub Contributions" width="90%" />
-  
-  <br/><br/>
-  
-  <h3>2025</h3>
-  <img src="assets/contributions_2025.svg" alt="AdityaxDeore's 2025 GitHub Contributions" width="90%" />
-  
-  <br/><br/>
-  
-  <h3>2024</h3>
-  <img src="assets/contributions_2024.svg" alt="AdityaxDeore's 2024 GitHub Contributions" width="90%" />
-  
-  <br/><br/>
-  <sub>Private contributions appear when enabled in GitHub settings.</sub>
-</div>
-
-<br/>
-<hr/>
-<br/>
-
-<div align="center">
-  <h2><font color="#58a6ff">Technologies & Tools</font></h2>
-  
-  <table width="100%" border="0" cellspacing="15">
-    <tr>
-      <td width="50%" align="center" style="border: 2px solid #1f6feb; border-radius: 12px; padding: 20px; background-color: #0d1117; vertical-align: top;">
-        <h3>Programming Languages</h3>
-        <br/>
-        <img src="https://skillicons.dev/icons?i=python,cpp,js,ts" alt="Programming Languages" />
-      </td>
-      <td width="50%" align="center" style="border: 2px solid #1f6feb; border-radius: 12px; padding: 20px; background-color: #0d1117; vertical-align: top;">
-        <h3>Frameworks & Libraries</h3>
-        <br/>
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nodejs,tensorflow,sklearn,pandas,numpy" alt="Frameworks & Libraries" />
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center" style="border: 2px solid #1f6feb; border-radius: 12px; padding: 20px; background-color: #0d1117; vertical-align: top;">
-        <h3>Databases</h3>
-        <br/>
-        <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" alt="Databases" />
-      </td>
-      <td width="50%" align="center" style="border: 2px solid #1f6feb; border-radius: 12px; padding: 20px; background-color: #0d1117; vertical-align: top;">
-        <h3>Tools & Platforms</h3>
-        <br/>
-        <img src="https://skillicons.dev/icons?i=git,github,linux,docker,githubactions" alt="Tools & Platforms" />
-      </td>
-    </tr>
-  </table>
-
-  <br/>
-  
-  <table width="100%" border="0" cellspacing="15">
-    <tr>
-      <td align="center" style="border: 2px solid #1f6feb; border-radius: 12px; padding: 20px; background-color: #0d1117;">
-        <h3>Soft Skills</h3>
-        <br/>
-        <img src="https://img.shields.io/badge/Problem%20Solving-1f6feb?style=for-the-badge" alt="Problem Solving" />
-        <img src="https://img.shields.io/badge/Teamwork-1f6feb?style=for-the-badge" alt="Teamwork" />
-        <img src="https://img.shields.io/badge/Decision%20Making-1f6feb?style=for-the-badge" alt="Decision Making" />
-        <img src="https://img.shields.io/badge/Critical%20Thinking-1f6feb?style=for-the-badge" alt="Critical Thinking" />
-        <img src="https://img.shields.io/badge/Adaptability-1f6feb?style=for-the-badge" alt="Adaptability" />
-      </td>
-    </tr>
-  </table>
-</div>
+Pune, Maharashtra, India. Open to internships — full-stack, AI/ML, data analytics.
