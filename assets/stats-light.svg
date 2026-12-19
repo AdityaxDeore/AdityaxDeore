@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150">
+<rect x="1" y="1" width="878" height="148" rx="16" fill="#f4f8fc" stroke="#d7e4f2"/>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.00s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.7s" begin="0.00s" fill="freeze"/>
+<text x="55" y="72" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#0b1220">119</text>
+<rect x="57" y="86" width="0" height="3" rx="1.5" fill="#2f9bff"><animate attributeName="width" from="0" to="34" dur="0.6s" begin="0.30s" fill="freeze"/></rect>
+<text x="57" y="112" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#5b6b7f">merged PRs</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.15s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.7s" begin="0.15s" fill="freeze"/>
+<text x="260" y="72" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#0b1220">47</text>
+<rect x="262" y="86" width="0" height="3" rx="1.5" fill="#2f9bff"><animate attributeName="width" from="0" to="34" dur="0.6s" begin="0.45s" fill="freeze"/></rect>
+<text x="262" y="112" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#5b6b7f">upstream repos</text></g><rect x="228" y="34" width="1" height="82" fill="#d7e4f2"/><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.30s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.7s" begin="0.30s" fill="freeze"/>
+<text x="465" y="72" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#0b1220">11,906</text>
+<rect x="467" y="86" width="0" height="3" rx="1.5" fill="#2f9bff"><animate attributeName="width" from="0" to="34" dur="0.6s" begin="0.60s" fill="freeze"/></rect>
+<text x="467" y="112" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#5b6b7f">contributions / yr</text></g><rect x="433" y="34" width="1" height="82" fill="#d7e4f2"/><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.45s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.7s" begin="0.45s" fill="freeze"/>
+<text x="670" y="72" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#0b1220">212</text>
+<rect x="672" y="86" width="0" height="3" rx="1.5" fill="#2f9bff"><animate attributeName="width" from="0" to="34" dur="0.6s" begin="0.75s" fill="freeze"/></rect>
+<text x="672" y="112" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14.5" fill="#5b6b7f">day longest streak</text></g><rect x="638" y="34" width="1" height="82" fill="#d7e4f2"/></svg>

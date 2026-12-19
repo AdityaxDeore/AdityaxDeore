@@ -1,83 +1,85 @@
 <div align="center">
-  <img src="assets/banner.png" width="100%" alt="Aditya Deore" />
+
+<img src="assets/banner.png" width="100%" alt="Aditya Deore — Full Stack AI Engineer"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg"/>
+  <img src="assets/typing-dark.svg" alt="Full-Stack + AI/ML Developer"/>
+</picture>
+
+B.Tech IT @ PCCOE, Pune · MLSC Technical Head · I build full-stack products with AI in them — and ship open source every week.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"/>
+  <img src="assets/stats-dark.svg" width="880" alt="119 merged PRs · 47 upstream repos · 11,906 contributions · 212-day streak"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.gif"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.gif"/>
+  <img src="assets/snake-dark.gif" width="880" alt="Contribution snake"/>
+</picture>
+
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-name-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-name-light.svg" />
-  <img src="assets/hero-name-dark.svg" width="100%" alt="Aditya Deore — Full-Stack + AI/ML Developer" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-work-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-work-light.svg"/>
+  <img src="assets/header-work-dark.svg" width="880" alt="Selected Work"/>
 </picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-about-light.svg" />
-  <img src="assets/header-about-dark.svg" width="100%" alt="About" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-pixel-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/about-pixel-light.svg" />
-  <img src="assets/about-pixel-dark.svg" width="100%" alt="About Aditya Deore" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-oss-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-oss-light.svg" />
-  <img src="assets/header-oss-dark.svg" width="100%" alt="Open Source" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/oss-stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/oss-stats-light.svg" />
-  <img src="assets/oss-stats-dark.svg" width="100%" alt="119 merged pull requests across 47 upstream repositories" />
-</picture>
-
-Contributing through four winter open-source programs: **KWoC** (till 15 Jan 2027), **WOCS** (till 31 Jan 2027), **SWoC Season 7** (1 Jan–30 Mar 2027) and **ECWoC 2027** (from 16 Jan 2027). Also Technical Head at MLSC PCCOE and Web Development Associate with ITSA Webmasters.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-stack-light.svg" />
-  <img src="assets/header-stack-dark.svg" width="100%" alt="Tech Stack" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-  <img src="assets/stack-dark.svg" width="100%" alt="Tech stack" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-projects-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-projects-light.svg" />
-  <img src="assets/header-projects-dark.svg" width="100%" alt="Selected Work" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg" />
-  <img src="assets/projects-dark.svg" width="100%" alt="Selected projects: GatiGo, Clarity, Code Campus, FinPilot" />
-</picture>
-
-- **[Clarity](https://github.com/AdityaxDeore/Clarity-Mental-Health-AI-assistance)** — student mental-wellbeing platform built for Smart India Hackathon 2025, where I led the team.
-- **[Code Campus](https://github.com/AdityaxDeore/Code-Campus)** — coding practice platform with guided hints and step-by-step explanations.
-- **[Brain Tumor Detection](https://github.com/AdityaxDeore/brain-tumor-detection)** — classical ML on 1,222 MRI scans; decision tree hit 97.14% held-out accuracy.
-- **[examforge](https://examforge-aditya-deores-projects-432fb748.vercel.app)** — teacher web app for classrooms and quizzes, Supabase + Vercel.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AdityaxDeore&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" height="160" />
-  <img src="https://streak-stats.demolab.com?user=AdityaxDeore&hide_border=true&theme=transparent" alt="Contribution streak" height="160" />
+<table>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gati-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/card-gati-light.svg"/><img src="assets/card-gati-dark.svg" width="430" alt="GatiGo"/></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-clarity-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/card-clarity-light.svg"/><img src="assets/card-clarity-dark.svg" width="430" alt="Clarity"/></picture></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-campus-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/card-campus-light.svg"/><img src="assets/card-campus-dark.svg" width="430" alt="Code Campus"/></picture></td>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/card-fin-light.svg"/><img src="assets/card-fin-dark.svg" width="430" alt="FinPilot"/></picture></td>
+</tr>
+</table>
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-connect-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-connect-light.svg" />
-  <img src="assets/header-connect-dark.svg" width="100%" alt="Connect" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-stack-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-stack-light.svg"/>
+  <img src="assets/header-stack-dark.svg" width="880" alt="Tech Stack"/>
+</picture>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/chips-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/chips-light.svg"/>
+  <img src="assets/chips-dark.svg" width="880" alt="Tech stack"/>
+</picture>
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-oss-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-oss-light.svg"/>
+  <img src="assets/header-oss-dark.svg" width="880" alt="Open Source"/>
+</picture>
+
+**119 pull requests merged** into 47 upstream repositories — including code-graph-rag, devtrack, LeadOrbit and OpenFlow. Currently contributing across Winter of Code Social, Kharagpur Winter of Code, Social Winter of Code and Elite Coders Winter of Code.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-connect-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-connect-light.svg"/>
+  <img src="assets/header-connect-dark.svg" width="880" alt="Connect"/>
 </picture>
 
 <div align="center">
 
-**[Portfolio](https://adityadeore.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/aditya-deore-3a725a263/)** · **[X](https://x.com/AdityaDeore2678)**
+[![Portfolio](https://img.shields.io/badge/Portfolio-adityadeore.vercel.app-2f9bff?style=for-the-badge&logo=vercel&logoColor=white)](https://adityadeore.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya_Deore-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-deore-3a725a263/)
+[![X](https://img.shields.io/badge/X-@AdityaDeore2678-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AdityaDeore2678)
+[![Email](https://img.shields.io/badge/Email-adityadeorework@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityadeorework@gmail.com)
 
-Pune, Maharashtra, India. Open to internships — full-stack, AI/ML, data analytics.
+<img src="assets/wave.gif" width="880" alt=""/>
+
+*Open to full-time internships from January 2027 — remote or hybrid, Pune first.*
 
 </div>
