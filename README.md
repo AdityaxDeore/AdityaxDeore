@@ -6,7 +6,7 @@
 
 B.Tech IT student at PCCOE, Pune (2024–2028). I build full-stack web apps and work on AI/ML — mostly Python and TypeScript, React on the frontend, FastAPI/Node on the backend.
 
-Open source is where I spend most of my time right now: **52 merged pull requests across 27 upstream repositories**, and counting.
+Open source is where I spend most of my time right now: **110 merged pull requests across 46 upstream repositories**, and counting.
 
 ## Currently
 
