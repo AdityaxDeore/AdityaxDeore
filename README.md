@@ -2,50 +2,82 @@
   <img src="assets/banner.png" width="100%" alt="Aditya Deore" />
 </div>
 
-# Aditya Deore
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-name-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-name-light.svg" />
+  <img src="assets/hero-name-dark.svg" width="100%" alt="Aditya Deore — Full-Stack + AI/ML Developer" />
+</picture>
 
-B.Tech IT student at PCCOE, Pune (2024–2028). I build full-stack web apps and work on AI/ML — mostly Python and TypeScript, React on the frontend, FastAPI/Node on the backend.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-about-light.svg" />
+  <img src="assets/header-about-dark.svg" width="100%" alt="About" />
+</picture>
 
-Open source is where I spend most of my time right now: **110 merged pull requests across 46 upstream repositories**, and counting.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-pixel-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-pixel-light.svg" />
+  <img src="assets/about-pixel-dark.svg" width="100%" alt="About Aditya Deore" />
+</picture>
 
-## Currently
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-oss-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-oss-light.svg" />
+  <img src="assets/header-oss-dark.svg" width="100%" alt="Open Source" />
+</picture>
 
-Contributing through four winter open-source programs:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/oss-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/oss-stats-light.svg" />
+  <img src="assets/oss-stats-dark.svg" width="100%" alt="119 merged pull requests across 47 upstream repositories" />
+</picture>
 
-- **KWoC** (Kharagpur Winter of Code) — coding till 15 Jan 2027
-- **WOCS** (Winter of Code Social) — coding till 31 Jan 2027
-- **SWoC** (Social Winter of Code, Season 7) — 1 Jan to 30 Mar 2027
-- **ECWoC** (Elite Coders Winter of Code 2027) — contribution from 16 Jan 2027
+Contributing through four winter open-source programs: **KWoC** (till 15 Jan 2027), **WOCS** (till 31 Jan 2027), **SWoC Season 7** (1 Jan–30 Mar 2027) and **ECWoC 2027** (from 16 Jan 2027). Also Technical Head at MLSC PCCOE and Web Development Associate with ITSA Webmasters.
 
-Also: Technical Head at MLSC PCCOE, Web Development Associate with ITSA Webmasters, and lead developer on GatiGo, a women-first ride-hailing platform for the Kolhapur MIDC region.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-stack-light.svg" />
+  <img src="assets/header-stack-dark.svg" width="100%" alt="Tech Stack" />
+</picture>
 
-## Selected work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img src="assets/stack-dark.svg" width="100%" alt="Tech stack" />
+</picture>
 
-- **[Clarity](https://github.com/AdityaxDeore/Clarity-Mental-Health-AI-assistance)** — student mental-wellbeing platform built for Smart India Hackathon 2025, where I led the team. Screening, confidential booking, peer support, SOS.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-projects-light.svg" />
+  <img src="assets/header-projects-dark.svg" width="100%" alt="Selected Work" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg" />
+  <img src="assets/projects-dark.svg" width="100%" alt="Selected projects: GatiGo, Clarity, Code Campus, FinPilot" />
+</picture>
+
+- **[Clarity](https://github.com/AdityaxDeore/Clarity-Mental-Health-AI-assistance)** — student mental-wellbeing platform built for Smart India Hackathon 2025, where I led the team.
 - **[Code Campus](https://github.com/AdityaxDeore/Code-Campus)** — coding practice platform with guided hints and step-by-step explanations.
 - **[Brain Tumor Detection](https://github.com/AdityaxDeore/brain-tumor-detection)** — classical ML on 1,222 MRI scans; decision tree hit 97.14% held-out accuracy.
 - **[examforge](https://examforge-aditya-deores-projects-432fb748.vercel.app)** — teacher web app for classrooms and quizzes, Supabase + Vercel.
-
-## Stack
-
-**Languages:** Python, C++, JavaScript, TypeScript, Java, SQL, Dart
-**Web:** React, Next.js, Node.js, Express, FastAPI, Tailwind CSS, Vite
-**Mobile:** Flutter
-**ML/CV:** TensorFlow, Keras, PyTorch, scikit-learn, OpenCV, MediaPipe
-**Data:** PostgreSQL, MongoDB, Supabase
-**Tools:** Git, GitHub Actions, Docker, Linux
-
-## GitHub
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AdityaxDeore&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" height="160" />
   <img src="https://streak-stats.demolab.com?user=AdityaxDeore&hide_border=true&theme=transparent" alt="Contribution streak" height="160" />
 </div>
 
-## Links
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-connect-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-connect-light.svg" />
+  <img src="assets/header-connect-dark.svg" width="100%" alt="Connect" />
+</picture>
 
-- Portfolio: https://adityadeore.vercel.app
-- LinkedIn: https://www.linkedin.com/in/aditya-deore-3a725a263/
-- X: https://x.com/AdityaDeore2678
+<div align="center">
+
+**[Portfolio](https://adityadeore.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/aditya-deore-3a725a263/)** · **[X](https://x.com/AdityaDeore2678)**
 
 Pune, Maharashtra, India. Open to internships — full-stack, AI/ML, data analytics.
+
+</div>
