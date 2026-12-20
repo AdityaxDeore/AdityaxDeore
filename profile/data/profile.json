@@ -24,7 +24,7 @@
     },
     {
       "label": "Looking for",
-      "text": "Full-time internship from Jan 2027 · remote/hybrid, 1 year"
+      "text": "Full-time internship from Jan 2027 · remote/hybrid"
     }
   ],
   "experience": [
@@ -277,56 +277,56 @@
       "name": "Portfolio",
       "handle": "adityadeore.vercel.app",
       "url": "https://adityadeore.vercel.app",
-      "icon": "simple-icons:vercel",
+      "icon": "logos:vercel-icon",
       "color": "#000000"
     },
     {
       "name": "GitHub",
       "handle": "AdityaxDeore",
       "url": "https://github.com/AdityaxDeore",
-      "icon": "simple-icons:github",
+      "icon": "logos:github-icon",
       "color": "#181717"
     },
     {
       "name": "LinkedIn",
       "handle": "aditya-deore",
       "url": "https://www.linkedin.com/in/aditya-deore-3a725a263/",
-      "icon": "simple-icons:linkedin",
+      "icon": "logos:linkedin-icon",
       "color": "#0A66C2"
     },
     {
       "name": "X",
       "handle": "@AdityaDeore2678",
       "url": "https://x.com/AdityaDeore2678",
-      "icon": "simple-icons:x",
+      "icon": "logos:x",
       "color": "#000000"
     },
     {
       "name": "Instagram",
       "handle": "@adi1yadeore",
       "url": "https://instagram.com/adi1yadeore",
-      "icon": "simple-icons:instagram",
+      "icon": "logos:instagram-icon",
       "color": "#E4405F"
     },
     {
       "name": "LeetCode",
       "handle": "Aditya_deore_",
       "url": "https://leetcode.com/u/Aditya_deore_",
-      "icon": "simple-icons:leetcode",
+      "icon": "devicon:leetcode",
       "color": "#FFA116"
     },
     {
       "name": "Discord",
       "handle": "insane267",
       "url": "",
-      "icon": "simple-icons:discord",
+      "icon": "logos:discord-icon",
       "color": "#5865F2"
     },
     {
       "name": "Email",
       "handle": "adityadeoreofficial@gmail.com",
       "url": "mailto:adityadeoreofficial@gmail.com",
-      "icon": "simple-icons:gmail",
+      "icon": "logos:google-gmail-2020",
       "color": "#EA4335"
     }
   ],
@@ -360,5 +360,35 @@
     "obamify",
     "artcraft-all"
   ],
-  "excludeFromShipped": []
+  "excludeFromShipped": [],
+  "languages": [
+    {
+      "name": "TypeScript",
+      "pct": 24
+    },
+    {
+      "name": "Python",
+      "pct": 20
+    },
+    {
+      "name": "Java",
+      "pct": 16
+    },
+    {
+      "name": "C++",
+      "pct": 13
+    },
+    {
+      "name": "Jupyter Notebook",
+      "pct": 11
+    },
+    {
+      "name": "HTML",
+      "pct": 9
+    },
+    {
+      "name": "JavaScript",
+      "pct": 7
+    }
+  ]
 }

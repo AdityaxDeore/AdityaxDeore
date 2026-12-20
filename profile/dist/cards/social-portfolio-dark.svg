@@ -14,6 +14,7 @@
 .breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
 .dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
 .blink{animation:blink 2.6s ease-in-out infinite}
+.scan{animation:scan 7s linear infinite both}
 @keyframes up{from{opacity:0;transform:translateY(14px)}}
 @keyframes fade{from{opacity:0}}
 @keyframes pop{from{opacity:0;transform:scale(.2)}}
@@ -27,11 +28,12 @@
 @keyframes breathe{to{transform:scale(1.07)}}
 @keyframes dash{from{stroke-dashoffset:var(--len)}}
 @keyframes blink{50%{opacity:.3}}
+@keyframes scan{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="card0"><rect width="209" height="66" rx="33"/></clipPath></defs>
 <g transform="translate(8 8)">
 <rect class="fade" style="animation-delay:0s" x=".75" y=".75" width="207.5" height="64.5" rx="33" fill="#151518" stroke="#29292e" stroke-width="1.5"/>
-<g class="pop" style="animation-delay:0.00s"><circle cx="33" cy="33" r="21" fill="#f4f2ec"/><svg x="22" y="22" width="22" height="22" viewBox="0 0 24 24" style="color:#151518" fill="#151518"><path fill="currentColor" d="m12 1.608l12 20.784H0Z"/></svg></g>
+<g class="pop" style="animation-delay:0.00s"><circle cx="33" cy="33" r="21" fill="#ffffff" stroke="#29292e"/><svg x="22" y="22" width="22" height="22" viewBox="0 0 256 222"><path d="m128 0l128 221.705H0z"/></svg></g>
 <text class="up" style="animation-delay:0.05s" x="64" y="30" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="14" fill="#f4f2ec">Portfolio</text>
 <text class="up" style="animation-delay:0.1s" x="64" y="47" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="9.5" fill="#6f6c66">adityadeore.vercel.app</text>
 </g>

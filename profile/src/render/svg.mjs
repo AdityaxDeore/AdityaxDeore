@@ -19,6 +19,7 @@ const CSS = `
 .breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
 .dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
 .blink{animation:blink 2.6s ease-in-out infinite}
+.scan{animation:scan 7s linear infinite both}
 @keyframes up{from{opacity:0;transform:translateY(14px)}}
 @keyframes fade{from{opacity:0}}
 @keyframes pop{from{opacity:0;transform:scale(.2)}}
@@ -32,6 +33,7 @@ const CSS = `
 @keyframes breathe{to{transform:scale(1.07)}}
 @keyframes dash{from{stroke-dashoffset:var(--len)}}
 @keyframes blink{50%{opacity:.3}}
+@keyframes scan{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}`;
 
 export class Svg {
@@ -141,6 +143,10 @@ export function ring(cx, cy, r, pct, stroke, track, width) {
     `<circle class="dash" style="--len:${n(on)}" cx="${n(cx)}" cy="${n(cy)}" r="${r}" fill="none" stroke="${stroke}" stroke-width="${width}" stroke-linecap="round" stroke-dasharray="${n(on)} ${n(c)}" stroke-dashoffset="0" transform="rotate(-90 ${n(cx)} ${n(cy)})"/>`;
 }
 
-// Inline an Iconify body (24x24 viewBox) at x,y.
-export const icon = (body, x, y, size, color) =>
-  body ? `<svg x="${n(x)}" y="${n(y)}" width="${size}" height="${size}" viewBox="0 0 24 24" style="color:${color}" fill="${color}">${body}</svg>` : "";
+// Inline an Iconify icon at x,y. Entries are a 24x24 body string or { body, w, h }.
+export function icon(entry, x, y, size, color) {
+  if (!entry) return "";
+  const { body, w = 24, h = 24 } = typeof entry === "string" ? { body: entry } : entry;
+  const paint = color ? ` style="color:${color}" fill="${color}"` : "";
+  return `<svg x="${n(x)}" y="${n(y)}" width="${size}" height="${size}" viewBox="0 0 ${w} ${h}"${paint}>${body}</svg>`;
+}

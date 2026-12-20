@@ -81,7 +81,7 @@ function social(x, i) {
     name: `social-${slug(x.name)}`, group: "socials", alt: `${x.name}: ${x.handle}`, href: x.url || undefined,
     w: W.quarter, h: 66, tone: "surface", r: 33,
     draw(s, t) {
-      s.add(`<g class="pop" style="animation-delay:${(i * 0.05).toFixed(2)}s"><circle cx="33" cy="33" r="21" fill="${t.fg}"/>${icon(s.icons[x.icon], 22, 22, 22, t.bg)}</g>`);
+      s.add(`<g class="pop" style="animation-delay:${(i * 0.05).toFixed(2)}s"><circle cx="33" cy="33" r="21" fill="#ffffff" stroke="${t.line}"/>${icon(s.icons[x.icon], 22, 22, 22)}</g>`);
       s.text(64, 30, s.fit("semi", x.name, 14, W.quarter - 80), { font: "semi", size: 14, fill: t.fg });
       s.text(64, 47, s.fit("mono", x.handle, 9.5, W.quarter - 78), { font: "mono", size: 9.5, fill: t.dim });
     },

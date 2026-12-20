@@ -10,6 +10,7 @@
 {{card languages}}
 {{card history}}{{card merges}}
 {{card oss}}
+{{card graph}}
 {{card now}}
 {{card experience}}{{card education}}
 {{card more-certs}}{{card more-experience}}

@@ -8,7 +8,7 @@ export async function loadIcons(names, file) {
     const want = missing.filter((n) => n.startsWith(`${prefix}:`)).map((n) => n.split(":")[1]);
     try {
       const json = await (await fetch(`https://api.iconify.design/${prefix}.json?icons=${want.join(",")}`)).json();
-      for (const [k, v] of Object.entries(json.icons || {})) icons[`${prefix}:${k}`] = v.body;
+      for (const [k, v] of Object.entries(json.icons || {})) icons[`${prefix}:${k}`] = { body: v.body, w: v.width || json.width || 24, h: v.height || json.height || 24 };
     } catch (e) {
       console.warn(`icons: ${prefix} fetch failed, rendering without them (${e.message})`);
     }

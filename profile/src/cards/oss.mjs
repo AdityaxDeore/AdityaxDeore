@@ -1,5 +1,5 @@
 import { C } from "../render/theme.mjs";
-import { sparkle, wave, ring } from "../render/svg.mjs";
+import { sparkle, wave } from "../render/svg.mjs";
 import { W, fmt, ago, caption, chip, accent } from "./kit.mjs";
 
 export default function oss({ cfg, s: st }) {
@@ -8,20 +8,16 @@ export default function oss({ cfg, s: st }) {
   const fresh = (iso) => Date.now() - new Date(iso) < 7 * 86400000;
 
   const main = {
-    name: "oss", alt: `${fmt(o.merged)} pull requests merged into ${o.repos.length} repos I don't own, ${o.rate}% merge rate`,
+    name: "oss", alt: `${fmt(o.merged)} pull requests merged into ${o.repos.length} repos I don't own`,
     href: pulls, w: W.full, h: 304, tone: C.teal,
     draw(s, t) {
       const ink = C.ink;
       caption(s, 40, 46, "Open source · pull requests into repos I don't own", t.muted);
       s.add(wave(s, 470, 41, 90, ink, { amp: 4, period: 18, width: 2.5 }));
-      s.add(ring(132, 176, 76, o.rate, ink, `${ink}24`, 15));
-      s.text(132, 186, `${o.rate}%`, { font: "display", size: 36, fill: ink, anchor: "middle" });
-      s.text(132, 208, "MERGED", { font: "mono", size: 10, ls: 1.2, fill: t.muted, anchor: "middle" });
-
-      s.roll(250, 172, fmt(o.merged), { size: 108, fill: ink, ls: -4 });
-      s.text(256, 210, "pull requests merged", { font: "display", size: 28, fill: ink });
-      s.text(256, 236, `${fmt(o.opened)} opened · ${o.repos.length} repos`, { font: "mono", size: 12, fill: t.muted });
-      let x = 256;
+      s.roll(36, 176, fmt(o.merged), { size: 120, fill: ink, ls: -4 });
+      s.text(42, 214, "pull requests merged", { font: "display", size: 30, fill: ink });
+      s.text(42, 240, `into ${o.repos.length} repos I don't own`, { font: "mono", size: 12, fill: t.muted });
+      let x = 42;
       for (const owner of o.owners.slice(0, 3)) {
         const label = `@${owner}`;
         if (x + s.width("mono", label, 11) + 24 > 560) break;

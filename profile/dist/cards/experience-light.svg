@@ -14,6 +14,7 @@
 .breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
 .dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
 .blink{animation:blink 2.6s ease-in-out infinite}
+.scan{animation:scan 7s linear infinite both}
 @keyframes up{from{opacity:0;transform:translateY(14px)}}
 @keyframes fade{from{opacity:0}}
 @keyframes pop{from{opacity:0;transform:scale(.2)}}
@@ -27,6 +28,7 @@
 @keyframes breathe{to{transform:scale(1.07)}}
 @keyframes dash{from{stroke-dashoffset:var(--len)}}
 @keyframes blink{50%{opacity:.3}}
+@keyframes scan{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="card0"><rect width="434" height="430" rx="26"/></clipPath></defs>
 <g transform="translate(8 8)">

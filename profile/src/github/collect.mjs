@@ -6,15 +6,19 @@ import { USER, YEAR } from "./queries.mjs";
 const repoOf = (item) => item.repository_url.split("/repos/")[1];
 
 async function searchPRs(rest, q) {
-  const byRepo = {};
+  const byRepo = {}, byDay = {};
   let total = 0;
   for (let page = 1; page <= 3; page++) {
     const r = await rest(`/search/issues?q=${encodeURIComponent(q)}&per_page=100&page=${page}`);
     total = r.total_count;
-    for (const it of r.items) byRepo[repoOf(it)] = (byRepo[repoOf(it)] || 0) + 1;
+    for (const it of r.items) {
+      byRepo[repoOf(it)] = (byRepo[repoOf(it)] || 0) + 1;
+      const d = (it.pull_request?.merged_at || it.closed_at || "").slice(0, 10);
+      if (d) byDay[d] = (byDay[d] || 0) + 1;
+    }
     if (r.items.length < 100) break;
   }
-  return { total, byRepo };
+  return { total, byRepo, byDay };
 }
 
 export async function collect(cfg, token) {

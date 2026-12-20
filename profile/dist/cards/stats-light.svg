@@ -14,6 +14,7 @@
 .breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
 .dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
 .blink{animation:blink 2.6s ease-in-out infinite}
+.scan{animation:scan 7s linear infinite both}
 @keyframes up{from{opacity:0;transform:translateY(14px)}}
 @keyframes fade{from{opacity:0}}
 @keyframes pop{from{opacity:0;transform:scale(.2)}}
@@ -27,6 +28,7 @@
 @keyframes breathe{to{transform:scale(1.07)}}
 @keyframes dash{from{stroke-dashoffset:var(--len)}}
 @keyframes blink{50%{opacity:.3}}
+@keyframes scan{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="card0"><rect width="434" height="480" rx="26"/></clipPath><clipPath id="r1"><rect x="20" y="52.3" width="269.28" height="103.2"/></clipPath></defs>
 <g transform="translate(8 8)">
@@ -77,6 +79,6 @@
 <text class="up" style="animation-delay:1.25s" x="171.33" y="454" font-family="'PDisplay','Arial Black',sans-serif" font-weight="800" font-size="24" fill="#fbfaf5">163</text>
 <rect class="pop" style="animation-delay:0.80s" x="286.7" y="404" width="119.3" height="62" rx="14" fill="#fbfaf5" fill-opacity=".12"/>
 <text class="up" style="animation-delay:1.3s" x="300.67" y="426" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="9" letter-spacing="0.8" fill="#fbfaf5c4">FOLLOWERS</text>
-<text class="up" style="animation-delay:1.35s" x="300.67" y="454" font-family="'PDisplay','Arial Black',sans-serif" font-weight="800" font-size="24" fill="#fbfaf5">375</text>
+<text class="up" style="animation-delay:1.35s" x="300.67" y="454" font-family="'PDisplay','Arial Black',sans-serif" font-weight="800" font-size="24" fill="#fbfaf5">376</text>
 </g>
 </svg>

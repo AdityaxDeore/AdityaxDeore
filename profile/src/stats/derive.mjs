@@ -53,7 +53,9 @@ export function derive(raw, cfg, now = new Date()) {
   for (const r of raw.user.repos.filter((r) => !skip.has(r.name.toLowerCase())))
     for (const [name, size, color] of r.languages) { bytes[name] = (bytes[name] || 0) + size; colors[name] = color; }
   const langTotal = sum(Object.values(bytes)) || 1;
-  const languages = Object.entries(bytes).sort((a, b) => b[1] - a[1]).slice(0, 6)
+  const languages = cfg.languages?.length
+    ? cfg.languages.map((l) => ({ ...l, color: colors[l.name] || "#888888" })) // the order and shares set in profile.json
+    : Object.entries(bytes).sort((a, b) => b[1] - a[1]).slice(0, 6)
     .map(([name, b]) => ({ name, pct: (b / langTotal) * 100, color: colors[name] || "#888888" }));
 
   // Open source: PRs into repos the user doesn't own.
@@ -109,6 +111,7 @@ export function derive(raw, cfg, now = new Date()) {
       repos: ossRepos,
       owners: Object.entries(owners).sort((a, b) => b[1] - a[1]).map(([o]) => o),
       latest: raw.latest,
+      byDay: merged.byDay || {},
     },
     picks,
     shipped,
