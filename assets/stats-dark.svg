@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="128" viewBox="0 0 880 128">
 <rect x="1" y="1" width="878" height="126" rx="14" fill="#0d1117" stroke="#21262d"/><g>
-<text x="48" y="64" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#e6edf3">128</text>
-<rect x="50" y="78" width="32" height="3" rx="1.5" fill="#2f9bff"><animate attributeName="width" from="0" to="32" dur="0.55s" begin="0.25s" fill="freeze"/></rect>
+<text x="48" y="64" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#2f9bff">128</text>
+<rect x="50" y="78" width="32" height="3" rx="1.5" fill="#2f9bff"></rect>
 <text x="50" y="104" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#8b98a9">merged PRs upstream</text></g><g>
-<text x="260" y="64" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#e6edf3">48</text>
-<rect x="262" y="78" width="32" height="3" rx="1.5" fill="#2f9bff"><animate attributeName="width" from="0" to="32" dur="0.55s" begin="0.37s" fill="freeze"/></rect>
+<text x="260" y="64" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#a371f7">48</text>
+<rect x="262" y="78" width="32" height="3" rx="1.5" fill="#a371f7"></rect>
 <text x="262" y="104" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#8b98a9">upstream repos</text></g><rect x="230" y="28" width="1" height="72" fill="#21262d"/><g>
-<text x="472" y="64" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#e6edf3">12,009</text>
-<rect x="474" y="78" width="32" height="3" rx="1.5" fill="#2f9bff"><animate attributeName="width" from="0" to="32" dur="0.55s" begin="0.49s" fill="freeze"/></rect>
+<text x="472" y="64" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#3fb950">12,009</text>
+<rect x="474" y="78" width="32" height="3" rx="1.5" fill="#3fb950"></rect>
 <text x="474" y="104" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#8b98a9">contributions / year</text></g><rect x="442" y="28" width="1" height="72" fill="#21262d"/><g>
-<text x="684" y="64" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#e6edf3">60-day</text>
-<rect x="686" y="78" width="32" height="3" rx="1.5" fill="#2f9bff"><animate attributeName="width" from="0" to="32" dur="0.55s" begin="0.61s" fill="freeze"/></rect>
+<text x="684" y="64" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#e3a008">60-day</text>
+<rect x="686" y="78" width="32" height="3" rx="1.5" fill="#e3a008"></rect>
 <text x="686" y="104" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#8b98a9">current streak</text></g><rect x="654" y="28" width="1" height="72" fill="#21262d"/></svg>
