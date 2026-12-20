@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="148" viewBox="0 0 430 148">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2f9bff"/><stop offset="1" stop-color="#7cc4ff"/></linearGradient></defs>
-<rect x="1" y="1" width="428" height="146" rx="16" fill="#0a0f16" stroke="#1c2a3a"/>
-<rect x="0" y="24" width="4" height="0" rx="2" fill="url(#g)"><animate attributeName="height" from="0" to="100" dur="0.9s" begin="0.3s" fill="freeze"/></rect>
-<text x="30" y="52" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="24" font-weight="750" fill="#e8eef5">Code Campus</text>
-<text x="386" y="52" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" fill="#2f9bff">↗</text>
-<text x="30" y="84" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" fill="#8b98a9">Coding practice platform for students</text>
-<text x="30" y="116" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#2f9bff">Solo build · 90+ learners</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="150" viewBox="0 0 430 150">
+<rect x="1" y="1" width="428" height="148" rx="14" fill="#0d1117" stroke="#21262d"/>
+<rect x="0" y="26" width="4" height="98" rx="2" fill="#2f9bff"><animate attributeName="height" from="0" to="98" dur="0.8s" begin="0.24s" fill="freeze"/></rect>
+<text x="28" y="50" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="23" font-weight="750" fill="#e6edf3">Code Campus</text>
+<text x="402" y="50" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#2f9bff">↗</text>
+<text x="28" y="80" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" fill="#8b98a9">Coding practice platform</text>
+<text x="28" y="112" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#2f9bff">Solo build · Design + build</text>
+<text x="28" y="134" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#8b98a9">React · Firebase</text></svg>
