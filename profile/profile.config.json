@@ -69,112 +69,237 @@
       "name": "GatiGo",
       "status": "LIVE",
       "url": "https://gatigopink.in",
-      "description": "Women-first ride-hailing platform"
+      "description": "Women-first ride-hailing platform",
+      "icon": "lucide:car-taxi-front",
+      "color": "#2f9bff"
     },
     {
       "name": "FinPilot",
       "status": "LIVE",
       "url": "https://finpilot-livid.vercel.app",
-      "description": "AI finance copilot"
+      "description": "AI finance copilot",
+      "icon": "lucide:wallet",
+      "color": "#8b5cf6"
     },
     {
       "name": "Clarity",
       "status": "LIVE",
       "repo": "Clarity-Mental-Health-AI-assistance",
-      "description": "Student mental-wellbeing platform, SIH 2025"
+      "description": "Student mental-wellbeing platform, SIH 2025",
+      "icon": "lucide:heart-pulse",
+      "color": "#22c55e"
     },
     {
       "name": "Code Campus",
       "status": "LIVE",
       "repo": "Code-Campus",
-      "description": "Coding learning platform"
+      "description": "Coding learning platform",
+      "icon": "lucide:graduation-cap",
+      "color": "#f59e0b"
     },
     {
       "name": "ExamForge",
       "status": "LIVE",
       "url": "https://examforge-aditya-deores-projects-432fb748.vercel.app",
-      "description": "Teacher quiz & classroom app"
+      "description": "Teacher quiz & classroom app",
+      "icon": "lucide:clipboard-check",
+      "color": "#ff6b4a"
     },
     {
       "name": "Brain Tumor Detection",
       "status": "LIVE",
       "repo": "brain-tumor-detection",
-      "description": "ML scan classifier"
+      "description": "ML scan classifier",
+      "icon": "lucide:brain",
+      "color": "#14b8a6"
     },
     {
       "name": "LiveKata",
       "status": "WIP",
       "repo": "livekata",
-      "description": "Live polling · React + Go + Redis"
+      "description": "Live polling · React + Go + Redis",
+      "icon": "lucide:radio",
+      "color": "#84cc16"
     }
   ],
   "blog": "https://adityadeore.vercel.app",
   "stack": [
-    "Python",
-    "C++",
-    "JavaScript",
-    "TypeScript",
-    "Java",
-    "SQL",
-    "React",
-    "Next.js",
-    "Node.js",
-    "Express",
-    "Tailwind",
-    "Flutter",
-    "TensorFlow",
-    "PyTorch",
-    "Scikit-learn",
-    "OpenCV",
-    "PostgreSQL",
-    "MongoDB",
-    "FastAPI",
-    "Git",
-    "Docker",
-    "Vercel",
-    "Firebase",
-    "Supabase"
+    {
+      "name": "Python",
+      "icon": "simple-icons:python",
+      "color": "#3776AB"
+    },
+    {
+      "name": "C++",
+      "icon": "simple-icons:cplusplus",
+      "color": "#00599C"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "simple-icons:javascript",
+      "color": "#F7DF1E"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "simple-icons:typescript",
+      "color": "#3178C6"
+    },
+    {
+      "name": "Java",
+      "icon": "simple-icons:openjdk",
+      "color": "#ED8B00"
+    },
+    {
+      "name": "SQL",
+      "color": "#336791"
+    },
+    {
+      "name": "React",
+      "icon": "simple-icons:react",
+      "color": "#61DAFB"
+    },
+    {
+      "name": "Next.js",
+      "icon": "simple-icons:nextdotjs",
+      "color": "#000000"
+    },
+    {
+      "name": "Node.js",
+      "icon": "simple-icons:nodedotjs",
+      "color": "#5FA04E"
+    },
+    {
+      "name": "Express",
+      "icon": "simple-icons:express",
+      "color": "#000000"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "simple-icons:tailwindcss",
+      "color": "#06B6D4"
+    },
+    {
+      "name": "Flutter",
+      "icon": "simple-icons:flutter",
+      "color": "#02569B"
+    },
+    {
+      "name": "TensorFlow",
+      "icon": "simple-icons:tensorflow",
+      "color": "#FF6F00"
+    },
+    {
+      "name": "PyTorch",
+      "icon": "simple-icons:pytorch",
+      "color": "#EE4C2C"
+    },
+    {
+      "name": "Scikit-learn",
+      "icon": "simple-icons:scikitlearn",
+      "color": "#F7931E"
+    },
+    {
+      "name": "OpenCV",
+      "icon": "simple-icons:opencv",
+      "color": "#5C3EE8"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "simple-icons:postgresql",
+      "color": "#4169E1"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "simple-icons:mongodb",
+      "color": "#47A248"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "simple-icons:fastapi",
+      "color": "#009688"
+    },
+    {
+      "name": "Git",
+      "icon": "simple-icons:git",
+      "color": "#F05032"
+    },
+    {
+      "name": "Docker",
+      "icon": "simple-icons:docker",
+      "color": "#2496ED"
+    },
+    {
+      "name": "Vercel",
+      "icon": "simple-icons:vercel",
+      "color": "#000000"
+    },
+    {
+      "name": "Firebase",
+      "icon": "simple-icons:firebase",
+      "color": "#DD2C00"
+    },
+    {
+      "name": "Supabase",
+      "icon": "simple-icons:supabase",
+      "color": "#3FCF8E"
+    }
   ],
   "socials": [
     {
       "name": "Portfolio",
       "handle": "adityadeore.vercel.app",
-      "url": "https://adityadeore.vercel.app"
+      "url": "https://adityadeore.vercel.app",
+      "icon": "simple-icons:vercel",
+      "color": "#000000"
     },
     {
       "name": "GitHub",
       "handle": "AdityaxDeore",
-      "url": "https://github.com/AdityaxDeore"
+      "url": "https://github.com/AdityaxDeore",
+      "icon": "simple-icons:github",
+      "color": "#181717"
     },
     {
       "name": "LinkedIn",
       "handle": "aditya-deore",
-      "url": "https://www.linkedin.com/in/aditya-deore-3a725a263/"
+      "url": "https://www.linkedin.com/in/aditya-deore-3a725a263/",
+      "icon": "simple-icons:linkedin",
+      "color": "#0A66C2"
     },
     {
       "name": "X",
       "handle": "@AdityaDeore2678",
-      "url": "https://x.com/AdityaDeore2678"
+      "url": "https://x.com/AdityaDeore2678",
+      "icon": "simple-icons:x",
+      "color": "#000000"
     },
     {
       "name": "Instagram",
       "handle": "@adi1yadeore",
-      "url": "https://instagram.com/adi1yadeore"
+      "url": "https://instagram.com/adi1yadeore",
+      "icon": "simple-icons:instagram",
+      "color": "#E4405F"
     },
     {
       "name": "LeetCode",
       "handle": "Aditya_deore_",
-      "url": "https://leetcode.com/u/Aditya_deore_"
+      "url": "https://leetcode.com/u/Aditya_deore_",
+      "icon": "simple-icons:leetcode",
+      "color": "#FFA116"
     },
     {
       "name": "Discord",
       "handle": "insane267",
-      "url": ""
+      "url": "",
+      "icon": "simple-icons:discord",
+      "color": "#5865F2"
     },
     {
       "name": "Email",
       "handle": "adityadeoreofficial@gmail.com",
-      "url": "mailto:adityadeoreofficial@gmail.com"
+      "url": "mailto:adityadeoreofficial@gmail.com",
+      "icon": "simple-icons:gmail",
+      "color": "#EA4335"
     }
   ],
   "footer": {
@@ -182,15 +307,21 @@
     "ctas": [
       {
         "label": "Email",
-        "url": "mailto:adityadeoreofficial@gmail.com"
+        "url": "mailto:adityadeoreofficial@gmail.com",
+        "icon": "simple-icons:gmail",
+        "color": "#EA4335"
       },
       {
         "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/aditya-deore-3a725a263/"
+        "url": "https://www.linkedin.com/in/aditya-deore-3a725a263/",
+        "icon": "simple-icons:linkedin",
+        "color": "#0A66C2"
       },
       {
         "label": "GitHub",
-        "url": "https://github.com/AdityaxDeore"
+        "url": "https://github.com/AdityaxDeore",
+        "icon": "simple-icons:github",
+        "color": "#181717"
       }
     ]
   },
@@ -198,5 +329,6 @@
     "obamify",
     "artcraft-all"
   ],
-  "excludeFromShipped": []
+  "excludeFromShipped": [],
+  "status": "Open to a full-time internship from Jan 2027, remote or hybrid"
 }

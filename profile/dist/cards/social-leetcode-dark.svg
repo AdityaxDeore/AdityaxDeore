@@ -1,22 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="225" height="110" viewBox="0 0 225 110" role="img" aria-label="LeetCode">
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="100" viewBox="0 0 225 100" role="img" aria-label="LeetCode">
 <title>LeetCode</title>
 <style>
-.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
-.fade{animation:fade .8s ease-out both}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
+.in{animation:in .5s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
+.drop{transform-box:fill-box;transform-origin:center;animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
 .sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
-.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.roll{animation:roll 1.4s cubic-bezier(.16,1,.3,1) both}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+.flick{transform-box:fill-box;transform-origin:bottom;animation:flick 1.6s ease-in-out infinite alternate}
+.march{animation:march 1.2s linear infinite}
+.bob{animation:bob 3.2s ease-in-out infinite alternate}
+.wig{transform-box:fill-box;transform-origin:center;animation:wig 4s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+@keyframes drop{from{opacity:0;transform:translate(-8px,-14px) rotate(-6deg)}to{opacity:1;transform:none}}
 @keyframes grow{from{transform:scaleY(0)}to{transform:none}}
 @keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
-@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@keyframes roll{from{transform:translateY(var(--from))}to{transform:none}}
+@keyframes ping{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
+@keyframes flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.06) skewX(-3deg)}100%{transform:scale(1.04,.95) skewX(2deg)}}
+@keyframes march{from{transform:translateX(0)}to{transform:translateX(-16px)}}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-9deg)}95%{transform:rotate(7deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<g transform="translate(8 8)">
-<path d="M26 0H183C206.4 0 209 2.6 209 26V68C209 91.4 206.4 94 183 94H26C2.6 94 0 91.4 0 68V26C0 2.6 2.6 0 26 0Z" fill="#161616" stroke="#2a2a2a"/>
-<circle cx="30" cy="34" r="6" fill="#8b5cf6" class="pop"/><g class="rise" style="animation-delay:0.06s"><text x="22" y="66" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="-0.3" fill="#f4f1ea">LeetCode</text></g><g class="rise" style="animation-delay:0.12s"><text x="22" y="84" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#a8a59e">Aditya_deore_</text></g><g class="pop" style="animation-delay:.12s"><circle cx="179" cy="32" r="14" fill="#f4f1ea"/><path d="M174 37L184 27M176 27H184V35" fill="none" stroke="#161616" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="drop">
+<rect x="9" y="9" width="210" height="85" rx="16" fill="#3a3a44"/>
+<rect x="5" y="5" width="210" height="85" rx="16" fill="#FFA116" stroke="#3a3a44" stroke-width="2"/>
 </g>
+<g class="wig" style="animation-delay:2.5s"><g><svg x="22" y="22" width="26" height="26" viewBox="0 0 24 24" style="color:#141417"><path fill="currentColor" d="M13.483 0a1.37 1.37 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.3 5.3 0 0 0-1.209 2.104a5 5 0 0 0-.125.513a5.5 5.5 0 0 0 .062 2.362a6 6 0 0 0 .349 1.017a5.9 5.9 0 0 0 1.271 1.818l4.277 4.193l.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.38 1.38 0 0 0-1.951-.003l-2.396 2.392a3.02 3.02 0 0 1-4.205.038l-.02-.019l-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.7 2.7 0 0 1 .066-.523a2.55 2.55 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0m-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382a1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382a1.38 1.38 0 0 0-1.38-1.382z"/></svg></g></g><text class="up" style="animation-delay:0.05s" x="58" y="42" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#141417">LeetCode</text><text class="up" style="animation-delay:0.10s" x="22" y="74" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#141417">Aditya_deore_</text>
 </svg>

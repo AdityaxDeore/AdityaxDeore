@@ -2,7 +2,7 @@ name: Update profile
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # daily at 03:00 UTC
+    - cron: "17 */3 * * *"   # every 3 hours, so new merges show up the same day
   workflow_dispatch:
   push:
     branches: [master]
