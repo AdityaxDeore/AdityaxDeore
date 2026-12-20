@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196">
+<rect x="1" y="1" width="878" height="194" rx="14" fill="#0d1117" stroke="#21262d"/><circle cx="34" cy="39" r="5" fill="#2f9bff"/>
+<text x="52" y="44" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#2f9bff">Languages</text>
+<text x="238" y="44" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="14.5" fill="#e6edf3">Python · TypeScript · JavaScript · C++ · Java · SQL</text><rect x="28" y="60" width="824" height="1" fill="#21262d"/><circle cx="34" cy="83" r="5" fill="#a371f7"/>
+<text x="52" y="88" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#a371f7">Frontend + Backend</text>
+<text x="238" y="88" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="14.5" fill="#e6edf3">React · Next.js · Node.js · FastAPI · Tailwind · Flutter</text><rect x="28" y="104" width="824" height="1" fill="#21262d"/><circle cx="34" cy="127" r="5" fill="#3fb950"/>
+<text x="52" y="132" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#3fb950">AI / ML</text>
+<text x="238" y="132" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="14.5" fill="#e6edf3">LangChain · LangGraph · RAG · TensorFlow · PyTorch · OpenCV</text><rect x="28" y="148" width="824" height="1" fill="#21262d"/><circle cx="34" cy="171" r="5" fill="#e3a008"/>
+<text x="52" y="176" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e3a008">Data + DevOps</text>
+<text x="238" y="176" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="14.5" fill="#e6edf3">PostgreSQL · MongoDB · Supabase · Docker · Vercel</text></svg>
