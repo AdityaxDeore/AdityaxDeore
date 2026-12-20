@@ -1,7 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="160" viewBox="0 0 880 160">
-<rect width="880" height="160" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" role="img" aria-label="Aditya Deore, Full-Stack + AI/ML Developer">
+<title>Aditya Deore, Full-Stack + AI/ML Developer</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(8 8)">
+<path d="M44 0H820C859.6 0 864 4.4 864 44V130C864 169.6 859.6 174 820 174H44C4.4 174 0 169.6 0 130V44C0 4.4 4.4 0 44 0Z" fill="#faf8f3" stroke="#e2ded3"/>
 
-<text x="32" y="70" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="700" fill="#18181b">Aditya Deore</text>
-<text x="32" y="108" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#4100f5">Full-Stack + AI/ML Developer</text>
-<text x="32" y="140" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#57606a">B.Tech IT @ PCCOE, Pune · MLSC Technical Head · I build full-stack products with AI in them.</text>
+<g class="rise"><text x="36" y="84" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#161616">Aditya Deore</text></g>
+<g class="rise" style="animation-delay:.1s"><text x="36" y="122" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#2f9bff">Full-Stack + AI/ML Developer</text></g>
+<g class="rise" style="animation-delay:.2s"><text x="36" y="154" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#5f5c55">B.Tech IT @ PCCOE, Pune · MLSC Technical Head · I build full-stack products with AI in them.</text></g>
+<path d="M664 36h0M664 56h0M664 76h0M664 96h0M664 116h0M664 136h0M684 36h0M684 56h0M684 76h0M684 96h0M684 116h0M684 136h0M704 36h0M704 56h0M704 76h0M704 96h0M704 116h0M704 136h0M724 36h0M724 56h0M724 76h0M724 96h0M724 116h0M724 136h0M744 36h0M744 56h0M744 76h0M744 96h0M744 116h0M744 136h0M764 36h0M764 56h0M764 76h0M764 96h0M764 116h0M764 136h0M784 36h0M784 56h0M784 76h0M784 96h0M784 116h0M784 136h0M804 36h0M804 56h0M804 76h0M804 96h0M804 116h0M804 136h0" stroke="#2f9bff" stroke-width="4" stroke-linecap="round" stroke-opacity=".45" class="pop"/>
+</g>
 </svg>

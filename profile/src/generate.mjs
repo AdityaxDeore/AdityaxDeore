@@ -78,8 +78,9 @@ const topLang = Object.entries(bytes).sort((a, b) => b[1] - a[1])[0]?.[0] ?? "n/
 for (const p of cfg.projects) {
   const r = await rest("/repos/" + cfg.username + "/" + p.repo);
   p.url = r.html_url;
-  const d = r.description || "";
-  p.description = d.length > 62 ? d.slice(0, 59).trimEnd() + "..." : d;
+  p.stars = r.stargazers_count;
+  p.language = r.language || "";
+  p.description = r.description || "";
 }
 
 const stats = {
@@ -93,39 +94,90 @@ const stats = {
 
 // ---- SVG cards (dark + light variants) ----
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+// Dark editorial theme: near-black card, hairline border, colored band header, accent pill.
 const palette = {
-  dark: { bg: "#0d1117", fg: "#e6edf3", muted: "#8b949e", accent: "#cdf564", border: "#30363d" },
-  light: { bg: "#ffffff", fg: "#18181b", muted: "#57606a", accent: "#4100f5", border: "#d0d7de" },
+  dark: { bg: "#161616", border: "#2a2a2a", fg: "#f4f1ea", muted: "#a8a59e", dim: "#77746e", band: "#2f9bff", bandInk: "#f4f1ea", pill: "#cdf564", pillInk: "#121212" },
+  light: { bg: "#faf8f3", border: "#e2ded3", fg: "#161616", muted: "#5f5c55", dim: "#8a867d", band: "#2f9bff", bandInk: "#ffffff", pill: "#161616", pillInk: "#faf8f3" },
 };
+const FONT = "Inter,'Segoe UI',Helvetica,Arial,sans-serif";
+const MONO = "'JetBrains Mono','SFMono-Regular',Consolas,monospace";
+const css = `<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>`;
 
-function card(theme, w, h, body) {
+// Squircle-ish rounded rectangle path (corner radius r, curvature k).
+const squircle = (x, y, w, h, r) =>
+  `M${x + r} ${y}H${x + w - r}C${x + w - r * 0.1} ${y} ${x + w} ${y + r * 0.1} ${x + w} ${y + r}V${y + h - r}C${x + w} ${y + h - r * 0.1} ${x + w - r * 0.1} ${y + h} ${x + w - r} ${y + h}H${x + r}C${x + r * 0.1} ${y + h} ${x} ${y + h - r * 0.1} ${x} ${y + h - r}V${y + r}C${x} ${y + r * 0.1} ${x + r * 0.1} ${y} ${x + r} ${y}Z`;
+
+function card(theme, w, h, title, body, radius = 36) {
   const c = palette[theme];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
-<rect width="${w}" height="${h}" rx="12" fill="${c.bg}" stroke="${c.border}"/>
-${body(c)}
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}">
+<title>${esc(title)}</title>
+${css}
+<g transform="translate(8 8)">
+<path d="${squircle(0, 0, w - 16, h - 16, radius)}" fill="${c.bg}" stroke="${c.border}"/>
+${body(c, w - 16, h - 16)}
+</g>
 </svg>
 `;
 }
 
-const cards = {
-  hero: (t) => card(t, 880, 160, (c) => `
-<text x="32" y="70" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="700" fill="${c.fg}">${esc(cfg.name)}</text>
-<text x="32" y="108" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="${c.accent}">${esc(cfg.title)}</text>
-<text x="32" y="140" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="${c.muted}">${esc(cfg.bio)}</text>`),
-  stats: (t) => card(t, 880, 130, (c) => {
-    const items = [["Contributions (all time)", stats.total], ["Merged PRs (others' repos)", stats.mergedPRs], ["Longest streak (days)", stats.longest], ["Top language", stats.topLang]];
-    return items.map(([label, value], i) => `
-<text x="${32 + i * 210}" y="58" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="${c.accent}">${esc(value)}</text>
-<text x="${32 + i * 210}" y="88" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="${c.muted}">${esc(label)}</text>`).join("") +
-      `<text x="32" y="116" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="${c.muted}">Updated ${stats.updated}</text>`;
-  }),
+// Word-wrap to lines of at most `max` characters, up to `lines` lines.
+function wrap(text, max, lines) {
+  const out = [];
+  let cur = "";
+  for (const word of String(text).split(/\s+/).filter(Boolean)) {
+    if ((cur + " " + word).trim().length > max) { out.push(cur); cur = word; } else cur = (cur + " " + word).trim();
+  }
+  if (cur) out.push(cur);
+  if (out.length > lines) { out.length = lines; out[lines - 1] = out[lines - 1].replace(/\s*\S*$/, "") + "…"; }
+  return out;
+}
+
+const dots = (x0, y0, cols, rows, gap) => {
+  let d = "";
+  for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) d += `M${x0 + i * gap} ${y0 + j * gap}h0`;
+  return d;
 };
+
+const cards = {
+  hero: (t) => card(t, 880, 190, `${cfg.name}, ${cfg.title}`, (c, w, h) => `
+<g class="rise"><text x="36" y="84" font-family="${FONT}" font-size="46" font-weight="700" letter-spacing="-1.5" fill="${c.fg}">${esc(cfg.name)}</text></g>
+<g class="rise" style="animation-delay:.1s"><text x="36" y="122" font-family="${FONT}" font-size="20" fill="${c.band}">${esc(cfg.title)}</text></g>
+<g class="rise" style="animation-delay:.2s"><text x="36" y="154" font-family="${FONT}" font-size="14" fill="${c.muted}">${esc(cfg.bio)}</text></g>
+<path d="${dots(w - 200, 36, 8, 6, 20)}" stroke="${c.band}" stroke-width="4" stroke-linecap="round" stroke-opacity=".45" class="pop"/>`, 44),
+  stats: (t) => card(t, 880, 150, `${stats.total} contributions, ${stats.mergedPRs} merged PRs, ${stats.longest}-day longest streak`, (c, w) => {
+    const items = [["Contributions", stats.total], ["Merged PRs", stats.mergedPRs], ["Longest streak", `${stats.longest}d`], ["Top language", stats.topLang]];
+    const cw = (w - 72) / items.length;
+    return items.map(([label, value], i) => `
+<g class="rise" style="animation-delay:${i * 0.08}s">
+<text x="${36 + i * cw}" y="70" font-family="${FONT}" font-size="34" font-weight="700" letter-spacing="-1" fill="${c.fg}">${esc(value)}</text>
+<text x="${36 + i * cw}" y="96" font-family="${MONO}" font-size="11" letter-spacing=".9" fill="${c.muted}">${esc(label.toUpperCase())}</text></g>`).join("") +
+      `<g class="fade" style="animation-delay:.4s"><text x="36" y="122" font-family="${MONO}" font-size="10" letter-spacing=".8" fill="${c.dim}">UPDATED ${stats.updated}</text></g>`;
+  }, 40),
+};
+
 for (const p of cfg.projects) {
   const slug = p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-  cards[`project-${slug}`] = (t) => card(t, 430, 110, (c) => `
-<text x="24" y="44" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="${c.fg}">${esc(p.name)}</text>
-<text x="24" y="72" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="${c.muted}">${esc(p.description)}</text>
-<text x="24" y="96" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="${c.accent}">View project →</text>`);
+  cards[`project-${slug}`] = (t) => card(t, 300, 252, `${p.name}: ${p.description}`, (c) => {
+    const lines = wrap(p.description, 38, 2);
+    return `
+<g class="fade"><path d="${squircle(10, 10, 264 - 0, 92, 30)}" fill="${c.band}"/>
+<path d="${dots(164, 28, 6, 3, 12)}" stroke="${c.bandInk}" stroke-width="3.6" stroke-linecap="round" stroke-opacity=".35"/></g>
+<g class="rise" style="animation-delay:.06s"><text x="28" y="88" font-family="${FONT}" font-size="60" font-weight="700" letter-spacing="-2" fill="${c.bandInk}">${esc(p.name[0])}</text></g>
+<g class="pop" style="animation-delay:.12s"><circle cx="246" cy="38" r="14" fill="${c.bandInk}"/>
+<path d="M241 43L251 33M243 33H251V41" fill="none" stroke="${c.band}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="rise" style="animation-delay:.18s"><text x="22" y="136" font-family="${FONT}" font-size="20" font-weight="700" letter-spacing="-.5" fill="${c.fg}">${esc(p.name)}</text></g>
+${lines.map((l, i) => `<g class="rise" style="animation-delay:${0.24 + i * 0.06}s"><text x="22" y="${160 + i * 18}" font-family="${FONT}" font-size="12.5" fill="${c.muted}">${esc(l)}</text></g>`).join("")}
+<g class="fade" style="animation-delay:.36s"><text x="22" y="214" font-family="${MONO}" font-size="10.5" letter-spacing=".8" fill="${c.muted}">★ ${p.stars}</text>
+<text x="${22 + 22 + String(p.stars).length * 7}" y="214" font-family="${MONO}" font-size="10.5" letter-spacing=".8" fill="${c.dim}">${esc(p.language)}</text></g>`;
+  });
 }
 
 const outDir = join(root, "profile", "dist", "cards");
