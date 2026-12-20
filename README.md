@@ -46,6 +46,6 @@
 <a href="mailto:adityadeoreofficial@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/footer-dark.svg"><img src="profile/dist/cards/footer-light.svg" width="100%" alt="Let's build something together."></picture></a>
 <a href="mailto:adityadeoreofficial@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/cta-email-dark.svg"><img src="profile/dist/cards/cta-email-light.svg" width="33.33%" alt="Email"></picture></a><a href="https://www.linkedin.com/in/aditya-deore-3a725a263/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/cta-linkedin-dark.svg"><img src="profile/dist/cards/cta-linkedin-light.svg" width="33.33%" alt="LinkedIn"></picture></a><a href="https://github.com/AdityaxDeore"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/cta-github-dark.svg"><img src="profile/dist/cards/cta-github-light.svg" width="33.33%" alt="GitHub"></picture></a>
 
-<sub>Refreshed automatically every 3 hours · last update 2026-12-20 18:00 UTC</sub>
+<sub>Refreshed automatically every 3 hours · last update 2026-12-20 21:32 UTC</sub>
 
 </div>
