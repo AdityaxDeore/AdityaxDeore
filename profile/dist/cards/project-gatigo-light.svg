@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="252" viewBox="0 0 300 252" role="img" aria-label="GatiGo: Women-first ride-hailing platform">
+<title>GatiGo: Women-first ride-hailing platform</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(8 8)">
+<path d="M36 0H248C280.4 0 284 3.6 284 36V200C284 232.4 280.4 236 248 236H36C3.6 236 0 232.4 0 200V36C0 3.6 3.6 0 36 0Z" fill="#faf8f3" stroke="#e2ded3"/>
+<g class="fade"><path d="M40 10H244C271 10 274 13 274 40V72C274 99 271 102 244 102H40C13 102 10 99 10 72V40C10 13 13 10 40 10Z" fill="#2f9bff"/><path d="M164 28h0M164 40h0M164 52h0M176 28h0M176 40h0M176 52h0M188 28h0M188 40h0M188 52h0M200 28h0M200 40h0M200 52h0M212 28h0M212 40h0M212 52h0M224 28h0M224 40h0M224 52h0" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-opacity=".35"/></g><g class="rise" style="animation-delay:0.06s"><text x="28" y="88" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-2" fill="#ffffff">G</text></g><g class="pop" style="animation-delay:.12s"><circle cx="246" cy="38" r="14" fill="#ffffff"/><path d="M241 43L251 33M243 33H251V41" fill="none" stroke="#2f9bff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g><g class="rise" style="animation-delay:0.12s"><text x="22" y="136" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="-0.5" fill="#161616">GatiGo</text></g><g class="rise" style="animation-delay:0.18s"><text x="22" y="160" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" letter-spacing="0" fill="#5f5c55">Women-first ride-hailing platform</text></g><g class="fade" style="animation-delay:.4s"><path d="M227 201H253C261.1 201 262 201.9 262 210V210C262 218.1 261.1 219 253 219H227C218.9 219 218 218.1 218 210V210C218 201.9 218.9 201 227 201Z" fill="#22c55e"/><text x="240" y="213.5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9" letter-spacing=".7" fill="#121212" text-anchor="middle">LIVE</text></g>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="170" viewBox="0 0 300 170" role="img" aria-label="C_Programming">
+<title>C_Programming</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(8 8)">
+<path d="M30 0H254C281 0 284 3 284 30V124C284 151 281 154 254 154H30C3 154 0 151 0 124V30C0 3 3 0 30 0Z" fill="#161616" stroke="#2a2a2a"/>
+<rect x="22" y="26" width="24" height="4" rx="2" fill="#555555" class="sweep"/><g class="rise" style="animation-delay:0.06s"><text x="22" y="62" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="-0.4" fill="#f4f1ea">C_Programming</text></g><g class="rise" style="animation-delay:0.12s"><text x="22" y="86" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" letter-spacing="0" fill="#a8a59e">Programs &amp; assignments for Logic</text></g><g class="rise" style="animation-delay:0.18s"><text x="22" y="103" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" letter-spacing="0" fill="#a8a59e">Building batch – C</text></g><g class="rise" style="animation-delay:0.24s"><text x="22" y="136" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#77746e">C   ★ 0   2026-12-12</text></g>
+</g>
+</svg>

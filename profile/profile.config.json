@@ -1,41 +1,202 @@
 {
   "username": "AdityaxDeore",
   "name": "Aditya Deore",
-  "title": "Full-Stack + AI/ML Developer",
-  "bio": "B.Tech IT @ PCCOE, Pune · MLSC Technical Head · I build full-stack products with AI in them.",
-  "status": "Open to full-time internships from January 2027 — remote or hybrid, Pune first.",
-  "links": {
-    "portfolio": "https://adityadeore.vercel.app",
-    "linkedin": "https://www.linkedin.com/in/aditya-deore-3a725a263/",
-    "x": "https://x.com/AdityaDeore2678",
-    "email": "mailto:adityadeorework@gmail.com"
+  "title": "Full-Stack & AI/ML Developer",
+  "tagline": "Building production apps, AI tools, and open source.",
+  "location": "Pune, Maharashtra, India",
+  "colors": {
+    "blue": "#2f9bff",
+    "violet": "#8b5cf6",
+    "green": "#22c55e",
+    "amber": "#f59e0b"
+  },
+  "now": [
+    "Shipping GatiGo, FinPilot & Clarity",
+    "Contributing to open source daily",
+    "Grinding DSA + AI/ML",
+    "Open to a full-time internship from Jan 2027 (remote/hybrid, 1 year)"
+  ],
+  "experience": [
+    {
+      "role": "Technical Head",
+      "org": "MLSC, PCCOE",
+      "dates": "May 2026 – Present",
+      "note": "Leading the dev team; chapter sites, deployments & GitHub workflows"
+    },
+    {
+      "role": "Lead Developer",
+      "org": "GatiGo Pink",
+      "dates": "Mar – Oct 2026",
+      "note": "Women-first ride-hailing for Kolhapur MIDC",
+      "url": "https://gatigopink.in"
+    },
+    {
+      "role": "AI/ML Intern",
+      "org": "Personify Health",
+      "dates": "Mar – May 2025",
+      "note": "Image classification models"
+    },
+    {
+      "role": "Web Development Associate",
+      "org": "ITSA, PCCOE",
+      "dates": "May 2025 – Jan 2026",
+      "note": ""
+    },
+    {
+      "role": "Lead Architect & Developer",
+      "org": "Metal Builds (Freelance)",
+      "dates": "Jun – Jul 2026",
+      "note": "MedNest"
+    }
+  ],
+  "education": {
+    "degree": "B.Tech, Information Technology",
+    "school": "PCCOE, Pune",
+    "years": "2024 – 2028",
+    "cgpa": "8.4/10"
+  },
+  "certifications": {
+    "featured": [
+      "IBM Data Analyst Professional Certificate",
+      "IBM SkillsBuild",
+      "Deloitte Data Analytics",
+      "Tata Data Visualisation"
+    ],
+    "more": 22
   },
   "projects": [
     {
+      "name": "GatiGo",
+      "status": "LIVE",
+      "url": "https://gatigopink.in",
+      "description": "Women-first ride-hailing platform"
+    },
+    {
+      "name": "FinPilot",
+      "status": "LIVE",
+      "url": "https://finpilot-livid.vercel.app",
+      "description": "AI finance copilot"
+    },
+    {
       "name": "Clarity",
-      "repo": "Clarity-Mental-Health-AI-assistance"
+      "status": "LIVE",
+      "repo": "Clarity-Mental-Health-AI-assistance",
+      "description": "Student mental-wellbeing platform, SIH 2025"
     },
     {
       "name": "Code Campus",
-      "repo": "Code-Campus"
+      "status": "LIVE",
+      "repo": "Code-Campus",
+      "description": "Coding learning platform"
     },
     {
-      "name": "PALANTIR",
-      "repo": "PALANTIR"
+      "name": "ExamForge",
+      "status": "LIVE",
+      "url": "https://examforge-aditya-deores-projects-432fb748.vercel.app",
+      "description": "Teacher quiz & classroom app"
     },
     {
-      "name": "WasteEasy",
-      "repo": "WasteEasy-Battery-AI"
+      "name": "Brain Tumor Detection",
+      "status": "LIVE",
+      "repo": "brain-tumor-detection",
+      "description": "ML scan classifier"
+    },
+    {
+      "name": "LiveKata",
+      "status": "WIP",
+      "repo": "livekata",
+      "description": "Live polling · React + Go + Redis"
     }
   ],
+  "blog": "https://adityadeore.vercel.app",
   "stack": [
+    "Python",
+    "C++",
+    "JavaScript",
     "TypeScript",
+    "Java",
+    "SQL",
     "React",
     "Next.js",
     "Node.js",
-    "Python",
+    "Express",
+    "Tailwind",
+    "Flutter",
+    "TensorFlow",
+    "PyTorch",
+    "Scikit-learn",
+    "OpenCV",
     "PostgreSQL",
+    "MongoDB",
+    "FastAPI",
+    "Git",
     "Docker",
-    "Git"
-  ]
+    "Vercel",
+    "Firebase",
+    "Supabase"
+  ],
+  "socials": [
+    {
+      "name": "Portfolio",
+      "handle": "adityadeore.vercel.app",
+      "url": "https://adityadeore.vercel.app"
+    },
+    {
+      "name": "GitHub",
+      "handle": "AdityaxDeore",
+      "url": "https://github.com/AdityaxDeore"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "aditya-deore",
+      "url": "https://www.linkedin.com/in/aditya-deore-3a725a263/"
+    },
+    {
+      "name": "X",
+      "handle": "@AdityaDeore2678",
+      "url": "https://x.com/AdityaDeore2678"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@adi1yadeore",
+      "url": "https://instagram.com/adi1yadeore"
+    },
+    {
+      "name": "LeetCode",
+      "handle": "Aditya_deore_",
+      "url": "https://leetcode.com/u/Aditya_deore_"
+    },
+    {
+      "name": "Discord",
+      "handle": "insane267",
+      "url": ""
+    },
+    {
+      "name": "Email",
+      "handle": "adityadeoreofficial@gmail.com",
+      "url": "mailto:adityadeoreofficial@gmail.com"
+    }
+  ],
+  "footer": {
+    "text": "Let's build something together",
+    "ctas": [
+      {
+        "label": "Email",
+        "url": "mailto:adityadeoreofficial@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/aditya-deore-3a725a263/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/AdityaxDeore"
+      }
+    ]
+  },
+  "excludeFromLanguages": [
+    "obamify",
+    "artcraft-all"
+  ],
+  "excludeFromShipped": []
 }

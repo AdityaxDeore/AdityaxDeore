@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="330" viewBox="0 0 450 330" role="img" aria-label="More experience">
+<title>More experience</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(8 8)">
+<path d="M32 0H402C430.8 0 434 3.2 434 32V282C434 310.8 430.8 314 402 314H32C3.2 314 0 310.8 0 282V32C0 3.2 3.2 0 32 0Z" fill="#161616" stroke="#2a2a2a"/>
+<circle cx="32" cy="36" r="4" fill="#8b5cf6"/><g class="rise" style="animation-delay:0.00s"><text x="44" y="40" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="0.8" fill="#a8a59e">ALSO</text></g><g class="rise" style="animation-delay:0.06s"><text x="28" y="82" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="-0.3" fill="#f4f1ea">Web Development Associate</text></g><g class="rise" style="animation-delay:0.12s"><text x="28" y="102" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" letter-spacing="0" fill="#f59e0b">ITSA, PCCOE</text></g><g class="rise" style="animation-delay:0.18s"><text x="406" y="82" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#a8a59e" text-anchor="end">MAY 2025 – JAN 2026</text></g><g class="rise" style="animation-delay:0.24s"><text x="28" y="158" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="-0.3" fill="#f4f1ea">Lead Architect &amp; Developer</text></g><g class="rise" style="animation-delay:0.30s"><text x="28" y="178" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" letter-spacing="0" fill="#2f9bff">Metal Builds (Freelance)</text></g><g class="rise" style="animation-delay:0.36s"><text x="406" y="158" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#a8a59e" text-anchor="end">JUN – JUL 2026</text></g><g class="rise" style="animation-delay:0.42s"><text x="28" y="198" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" letter-spacing="0" fill="#a8a59e">MedNest</text></g><g class="rise" style="animation-delay:0.48s"><text x="28" y="244" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="0.8" fill="#2f9bff">FULL HISTORY ON LINKEDIN →</text></g>
+</g>
+</svg>

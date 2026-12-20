@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="90" viewBox="0 0 300 90" role="img" aria-label="GitHub">
+<title>GitHub</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(8 8)">
+<path d="M30 0H254C281 0 284 3 284 30V44C284 71 281 74 254 74H30C3 74 0 71 0 44V30C0 3 3 0 30 0Z" fill="#faf8f3" stroke="#e2ded3"/>
+<path d="M32 10H252C271.8 10 274 12.2 274 32V42C274 61.8 271.8 64 252 64H32C12.2 64 10 61.8 10 42V32C10 12.2 12.2 10 32 10Z" fill="#22c55e" class="fade"/><g class="rise" style="animation-delay:0.06s"><text x="32" y="43" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="0" fill="#121212">GitHub</text></g><g class="pop" style="animation-delay:.12s"><circle cx="240" cy="37" r="14" fill="#121212"/><path d="M235 42L245 32M237 32H245V40" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

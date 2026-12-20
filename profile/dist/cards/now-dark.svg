@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="218" viewBox="0 0 900 218" role="img" aria-label="What I'm doing now">
+<title>What I'm doing now</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(8 8)">
+<path d="M32 0H852C880.8 0 884 3.2 884 32V170C884 198.8 880.8 202 852 202H32C3.2 202 0 198.8 0 170V32C0 3.2 3.2 0 32 0Z" fill="#161616" stroke="#2a2a2a"/>
+<circle cx="32" cy="36" r="4" fill="#2f9bff"/><g class="rise" style="animation-delay:0.00s"><text x="44" y="40" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="0.8" fill="#a8a59e">NOW</text></g><circle cx="34" cy="73" r="4" fill="#2f9bff" class="pop" style="animation-delay:0.10s"/><g class="rise" style="animation-delay:0.06s"><text x="50" y="78" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" letter-spacing="0" fill="#f4f1ea">Shipping GatiGo, FinPilot &amp; Clarity</text></g><circle cx="34" cy="105" r="4" fill="#8b5cf6" class="pop" style="animation-delay:0.18s"/><g class="rise" style="animation-delay:0.12s"><text x="50" y="110" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" letter-spacing="0" fill="#f4f1ea">Contributing to open source daily</text></g><circle cx="34" cy="137" r="4" fill="#22c55e" class="pop" style="animation-delay:0.26s"/><g class="rise" style="animation-delay:0.18s"><text x="50" y="142" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" letter-spacing="0" fill="#f4f1ea">Grinding DSA + AI/ML</text></g><circle cx="34" cy="169" r="4" fill="#f59e0b" class="pop" style="animation-delay:0.34s"/><g class="rise" style="animation-delay:0.24s"><text x="50" y="174" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" letter-spacing="0" fill="#f4f1ea">Open to a full-time internship from Jan 2027 (remote/hybrid, 1 year)</text></g>
+</g>
+</svg>

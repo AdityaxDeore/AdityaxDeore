@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" role="img" aria-label="Read the blog">
+<title>Read the blog</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.3,1.35,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .75s cubic-bezier(.2,.8,.2,1) both}
+.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
+@keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(8 8)">
+<path d="M32 0H852C880.8 0 884 3.2 884 32V92C884 120.8 880.8 124 852 124H32C3.2 124 0 120.8 0 92V32C0 3.2 3.2 0 32 0Z" fill="#161616" stroke="#2a2a2a"/>
+<circle cx="32" cy="36" r="4" fill="#22c55e"/><g class="rise" style="animation-delay:0.00s"><text x="44" y="40" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="0.8" fill="#a8a59e">BLOG</text></g><g class="rise" style="animation-delay:0.06s"><text x="28" y="88" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="-0.6" fill="#f4f1ea">Notes on building, shipping and learning in public</text></g><g class="rise" style="animation-delay:0.12s"><text x="28" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="0.8" fill="#a8a59e">ADITYADEORE.VERCEL.APP</text></g><g class="pop" style="animation-delay:.12s"><circle cx="838" cy="62" r="14" fill="#22c55e"/><path d="M833 67L843 57M835 57H843V65" fill="none" stroke="#121212" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>
