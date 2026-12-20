@@ -1,0 +1,41 @@
+{
+  "username": "AdityaxDeore",
+  "name": "Aditya Deore",
+  "title": "Full-Stack + AI/ML Developer",
+  "bio": "B.Tech IT @ PCCOE, Pune · MLSC Technical Head · I build full-stack products with AI in them.",
+  "status": "Open to full-time internships from January 2027 — remote or hybrid, Pune first.",
+  "links": {
+    "portfolio": "https://adityadeore.vercel.app",
+    "linkedin": "https://www.linkedin.com/in/aditya-deore-3a725a263/",
+    "x": "https://x.com/AdityaDeore2678",
+    "email": "mailto:adityadeorework@gmail.com"
+  },
+  "projects": [
+    {
+      "name": "Clarity",
+      "repo": "Clarity-Mental-Health-AI-assistance"
+    },
+    {
+      "name": "Code Campus",
+      "repo": "Code-Campus"
+    },
+    {
+      "name": "PALANTIR",
+      "repo": "PALANTIR"
+    },
+    {
+      "name": "WasteEasy",
+      "repo": "WasteEasy-Battery-AI"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "PostgreSQL",
+    "Docker",
+    "Git"
+  ]
+}
