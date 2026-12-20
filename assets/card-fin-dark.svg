@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="430" height="150" viewBox="0 0 430 150">
 <rect x="1" y="1" width="428" height="148" rx="14" fill="#0d1117" stroke="#21262d"/>
-<rect x="0" y="26" width="4" height="98" rx="2" fill="#2f9bff"><animate attributeName="height" from="0" to="98" dur="0.8s" begin="0.36s" fill="freeze"/></rect>
+<rect x="0" y="26" width="4" height="98" rx="2" fill="#e3a008"></rect>
 <text x="28" y="50" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="23" font-weight="750" fill="#e6edf3">FinPilot</text>
-<text x="402" y="50" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#2f9bff">↗</text>
+<text x="402" y="50" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" fill="#e3a008">↗</text>
+<text x="356" y="50" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="17" font-weight="700" fill="#e3a008" opacity="0.85">◈</text>
 <text x="28" y="80" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" fill="#8b98a9">AI finance assistant</text>
-<text x="28" y="112" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#2f9bff">HackMatrix 5.0 · Team build</text>
+<text x="28" y="112" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#e3a008">HackMatrix 5.0 · Team build</text>
 <text x="28" y="134" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#8b98a9">Next.js · LLM APIs</text></svg>
