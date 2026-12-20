@@ -11,7 +11,7 @@
   <a href="mailto:adityadeorework@gmail.com">Email</a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/stats-dark.svg"><img src="profile/dist/cards/stats-light.svg" width="100%" alt="12,056 contributions, 128 merged PRs, 205-day longest streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/stats-dark.svg"><img src="profile/dist/cards/stats-light.svg" width="100%" alt="12,057 contributions, 128 merged PRs, 205-day longest streak"></picture>
 
 </div>
 
