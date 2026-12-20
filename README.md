@@ -48,10 +48,13 @@ Social Winter of Code and Elite Coders Winter of Code.
 
 ## Stack
 
-`Python` `TypeScript` `JavaScript` `C++` `Java` `SQL` ·
-`React` `Next.js` `Node.js` `FastAPI` `Tailwind` `Flutter` ·
-`LangChain` `LangGraph` `RAG` `TensorFlow` `PyTorch` `OpenCV` ·
-`PostgreSQL` `MongoDB` `Supabase` `Docker` `Vercel`
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"/>
+  <img src="assets/stack-dark.svg" width="880" alt="Languages: Python, TypeScript, JavaScript, C++, Java, SQL. Frontend and backend: React, Next.js, Node.js, FastAPI, Tailwind, Flutter. AI/ML: LangChain, LangGraph, RAG, TensorFlow, PyTorch, OpenCV. Data and DevOps: PostgreSQL, MongoDB, Supabase, Docker, Vercel"/>
+</picture>
+</div>
 
 ## Connect
 
