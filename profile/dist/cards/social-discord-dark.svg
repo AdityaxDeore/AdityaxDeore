@@ -1,35 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="225" height="100" viewBox="0 0 225 100" role="img" aria-label="Discord">
-<title>Discord</title>
-<style>
-.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
-.in{animation:in .5s ease-out both}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
-.drop{transform-box:fill-box;transform-origin:center;animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
-.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
-.roll{animation:roll 1.4s cubic-bezier(.16,1,.3,1) both}
-.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
-.flick{transform-box:fill-box;transform-origin:bottom;animation:flick 1.6s ease-in-out infinite alternate}
-.march{animation:march 1.2s linear infinite}
-.bob{animation:bob 3.2s ease-in-out infinite alternate}
-.wig{transform-box:fill-box;transform-origin:center;animation:wig 4s ease-in-out infinite}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes in{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
-@keyframes drop{from{opacity:0;transform:translate(-8px,-14px) rotate(-6deg)}to{opacity:1;transform:none}}
-@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
-@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
-@keyframes roll{from{transform:translateY(var(--from))}to{transform:none}}
-@keyframes ping{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
-@keyframes flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.06) skewX(-3deg)}100%{transform:scale(1.04,.95) skewX(2deg)}}
-@keyframes march{from{transform:translateX(0)}to{transform:translateX(-16px)}}
-@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
-@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-9deg)}95%{transform:rotate(7deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<g class="drop">
-<rect x="9" y="9" width="210" height="85" rx="16" fill="#3a3a44"/>
-<rect x="5" y="5" width="210" height="85" rx="16" fill="#5865F2" stroke="#3a3a44" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="82" viewBox="0 0 225 82" role="img" aria-label="Discord: insane267">
+<title>Discord: insane267</title>
+<style>@font-face{font-family:'PSans';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAU8ABAAAAAACdwAAATgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgh4cSgZgP1NUQVRaAFQRCAqGFIUvCxgAATYCJAMsBCAFhDIHIAwHG0cIyB6D424pdV+PxbwhGPfYdPD/tfZ27uue+QgqQDKKsXwcC8ngWaGMRhmlUtG4Rm3m4D39S5fOUqmlQvRA8XMgAI7ZrTUKbCAbYPo8IszbdPsoen6gpE1dmibYKlCyKZYAJuABisjuphZq1CxUSgeKYLBTa1+tg7y/Hvh3oZ8HkVcYXh30Tv2qCKQBgDHiSShOBJIG8KGl+lY2xHeH4EYIHuKYAYJnCtIMwVBANABCWig2xXAz+OtW92kLAUCY3poQsP7GGYgza1Bwz1gcxFhqRMeYT8P9njIgM9BwUDLmRMgRWVW3KgDG8UKCsSg44NaAwRcjbJGNYXW/DGX34VpQJhwcjywQoqGAysd9+L/xgYmgEL4B3IcyduXJVhEThADjgZh/YrrexoLTMIGInf7zBoh/2nwA7QHAN5h3gQauROIcKLMDrRhLKzEUKQTbQy2JIGhMKoxIJTA08WfPMRYYBQAERFAxyAdAwAK93AEYJrWKuStqBJAWZ7wJPXQsiHsEMEGVI+HEBk5Eq6Jl0aJoAQjLJ8K+NwcgBaAKyIB/gMYApL+rTwxFPp2unw3H5zxRz7hvKuqazqWVOX30CBnz8KFz8hxvnsDJx+uhQ1yHmaY+fIqMefbIZdqDBw847JUP7z50nnr/PpzIsBjz6N6jCM59qwaQT3NhZnadkeSjgzudAR50ysQNPEOj9mCK1EdT5EIcLKwxezzwkMtbDHVzcbmyBxnTjDdj2SsgzsXhMC440WJkDi7h3tRGRHGhe1j6DDOHfDIuv43r3m/fqnt33bZk2KdpL8v2bG379GVre/XeMOZdHHOKf0aWsut+zR7L2L5zLPrrcp1kVcYIIXuMV9ff7K2J9XvagjNEg+Ql63Wakg1hliizPeRcUtPy+r+TF4s9bqR4dRbEpcbfnjgIOXx0KNweN7pnZHWzKMElLQzBc7QnX9AqGlEZ9IBDCcvWmUylq2kBh0+JS9ZqtSXraSlMXUSlc5vWs5B17dyeh+XsdXdFgxXFG9QaFrJekYhO2eu1akjRkFfWeywd1lqglfuzon/9b3CIqeFllcaGuZCZHXOhaeQM756/af7dZKdMbm0tymwqb/U8mbgiatmyYVrboqusiaMONlhH+3E/pSWrOkUsc2NRVlMF2+tEwsqoJQto/ZDVj4XA+Qq8GGifs0mtLE9JcS2pDKRbysCr11vOZxWX8rvLK4irpCR9GWDkMUEo+UMcsAl0sQ+CAG/s//bXDJlH6XfcLg7AJz1pNnPbFf3W/kjfrY6PAccACP/WVdm1UHoT+4F1tVRkBGlkXuLabwFBuJ+ZYCBKjp3qXzETSgu/BQN+4DC0Ao4hIGWWs1lMwuQ7AhkPekk4AVwJUiA13gOT9Q6cNuu7fTsIdDGLQjW6UyTSpijo4Ckf9AgUDno5qoIRcJU0j7J3h2kWJgpmTUgKRjoqWXJZkTp8XMK1vkisVHEoDAvG9NOrWRj14MHoaGiRmpiRMLg0xMqtuytBx8IsUq50mTJlKaGhQ0qTb8vnKqCSSVkLzL4bSxuWkiXI3aM1KEYKOKQ6srKGhdUQ+NYDkbKXIZovEpsWJnLwok44Cz2MCiysQiFpWQ4ViJQ4AWRKrQjFMmQwhVoUpXSqy7ZmMJkmhAy6icNJ7Fia/g6wg/g3DUx4RWcAAAA=) format('woff2')}@font-face{font-family:'PMono';font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAATEABAAAAAACOgAAARoAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwAZBEICoYUhRYLGgABNgIkAzAEIAWEKAcgDAcbOgdRlDDKPLIvCuyGY0N4CVWLI5poXP1RtTDBD2NW8Woux/IiIfKAU9B/rWW/P7MbYJBXUVHRDBaNQwVkbDSh0cj2JP18Xvb+pKv8GimgZIrJFFIygMrrSj6tr4XPve1Z5oF2/utHGmjeBRhEAwp3N/CJjHzKu1v/A1jD1rlRCDlagw41FJ3Cjt/8+WPGbw04X4ttNuPRj1VwVGoG0EDnA8m6O2otgTu8wwOlA9VTgJ3BXsT/kQhkAgBjxJFAChFIVykaGnUtPbCTBySTAdQIOrAEx6nNWfXgCzS7minkT6UWmKVtkGhhJ5ANHoBUYzgx5Xf7OImiBLDbJgHo8Y+ADigIXQCGNIay/KO6OwC3IiwplgDcp6xa6HkmrNodqLWNSCoDhQSgkeBSKK0IWDo5LcpBCnlxxEIuAAgYQEVR0AtbAIABBwoRBAp5GQTk8keAiFIcGRU9yy+IKMn9rFt10TmnnXQ0Ie0ixJuDa7KUhul/qKV7Ci8QtzTKptxrGNH7MTiSJEOzo0K9d3n37t5Ac8QYzQW5e4WTm8R7EoxEZObsWt+eTYSKfLDsXBvEIpZW+deBzCyiH32i8BqG0dwjdwOYwAgTJPIRYMjYhiEjbW4YIzGs44Lh8Vh8amOoBM2Nkr6NaVGDWC95upHMboPZWty7vg7LIDHqX91cEA9AWFoW7OnxgWVUzLFwGA+E3JHJTDWLkFlOrCEhBrOa3a8K+BPv6evsS1ofP9DaphwYOVWYbbJe+Hm7emejvX+YN/G9TpUsMEg4XJfZRTfROQ0nMnzSMg5CZppYWlQ8Xn1QVDwW+MQ1kiLmTyHie3IqFuncgwYNrnV0xYgThIyILheKKiI+Y4h/y9/kAz484qEnRaOKPMm2NtZ2ccpBvZYvOVVQeJcehvBUZiC5gK3Q0v7pmflh8dSHZ3Vkv09XQ0ML38Wl9Mnbtou0pfOpKbmXE2JHbQ14xLuvpbFd3i+HXs3Wx+K8vsyyxWKaZWktEpfziuI6saSweLRaxHqam69er+IhK61BwzDa+hJKu/Uo1rnazgrZ2HSmvzRXWlvHqFR0w4iwvrW62rYIyfPgttr/azQL68o/JpnriUfjqKOJ3HepuKMgSAEPEEKGf0zvFwx5swhf+j4CsBKvDc9KHPcTfk0liI8C3Mf108Tt/9KnnwxzMtkmiS8QMgDC90RlqIaXKB0DiGHIzBuGaIPQhjb5TktPHkRQ8ZvqAM8EMu2T6pBwqLs5BjJs4CinAZe8xSJp91Jksh2InE7GXl8vCpTrE4Za5ZQJMtWTELCLIYed/tG5kGCYgQ5Hr5EVR0tFopWMlIqNTj8ZFQUlqyYyViwz7n/xRa0M9Ayy20MfosFCaj5LKZCjQL78cHoYTVjMcNBlUJCTtDhmwEbxilSlmIGRi3kDdCmQh2w7pScHsjaGsncw00k1GQk6S8TGSsnA3MqYNuROVkYWtFy5FFS1cRteDjDJQCd3glFztx5MRzBUS84pAEjhqZJlfhsAAAA=) format('woff2')}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.roll{animation:roll 1.5s cubic-bezier(.16,1,.3,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.float{animation:float 5s ease-in-out infinite alternate}
+.drift{animation:drift 2.6s linear infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
+.dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 2.6s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes roll{from{transform:translateY(var(--from))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translate(4px,-10px) rotate(5deg)}}
+@keyframes drift{to{transform:translateX(var(--p))}}
+@keyframes ping{0%{opacity:.8;transform:scale(1)}80%,100%{opacity:0;transform:scale(3)}}
+@keyframes breathe{to{transform:scale(1.07)}}
+@keyframes dash{from{stroke-dashoffset:var(--len)}}
+@keyframes blink{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card0"><rect width="209" height="66" rx="33"/></clipPath></defs>
+<g transform="translate(8 8)">
+<rect class="fade" style="animation-delay:0s" x=".75" y=".75" width="207.5" height="64.5" rx="33" fill="#151518" stroke="#29292e" stroke-width="1.5"/>
+<g class="pop" style="animation-delay:0.30s"><circle cx="33" cy="33" r="21" fill="#f4f2ec"/><svg x="22" y="22" width="22" height="22" viewBox="0 0 24 24" style="color:#151518" fill="#151518"><path fill="currentColor" d="M20.317 4.37a19.8 19.8 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.3 18.3 0 0 0-5.487 0a13 13 0 0 0-.617-1.25a.08.08 0 0 0-.079-.037A19.7 19.7 0 0 0 3.677 4.37a.1.1 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.08.08 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.08.08 0 0 0 .084-.028a14 14 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13 13 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10 10 0 0 0 .372-.292a.07.07 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.07.07 0 0 1 .078.01q.181.149.373.292a.077.077 0 0 1-.006.127a12.3 12.3 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.08.08 0 0 0 .084.028a19.8 19.8 0 0 0 6.002-3.03a.08.08 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.03M8.02 15.33c-1.182 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418m7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418"/></svg></g>
+<text class="up" style="animation-delay:0.05s" x="64" y="30" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="14" fill="#f4f2ec">Discord</text>
+<text class="up" style="animation-delay:0.1s" x="64" y="47" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="9.5" fill="#6f6c66">insane267</text>
 </g>
-<g class="wig" style="animation-delay:3.0s"><g><svg x="22" y="22" width="26" height="26" viewBox="0 0 24 24" style="color:#ffffff"><path fill="currentColor" d="M20.317 4.37a19.8 19.8 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.3 18.3 0 0 0-5.487 0a13 13 0 0 0-.617-1.25a.08.08 0 0 0-.079-.037A19.7 19.7 0 0 0 3.677 4.37a.1.1 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.08.08 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.08.08 0 0 0 .084-.028a14 14 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13 13 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10 10 0 0 0 .372-.292a.07.07 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.07.07 0 0 1 .078.01q.181.149.373.292a.077.077 0 0 1-.006.127a12.3 12.3 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.08.08 0 0 0 .084.028a19.8 19.8 0 0 0 6.002-3.03a.08.08 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.03M8.02 15.33c-1.182 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418m7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418"/></svg></g></g><text class="up" style="animation-delay:0.05s" x="58" y="42" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#ffffff">Discord</text><text class="up" style="animation-delay:0.10s" x="22" y="74" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">insane267</text>
 </svg>

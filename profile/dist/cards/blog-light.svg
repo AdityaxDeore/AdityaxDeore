@@ -1,35 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-label="Read the blog">
-<title>Read the blog</title>
-<style>
-.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
-.in{animation:in .5s ease-out both}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
-.drop{transform-box:fill-box;transform-origin:center;animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
-.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
-.roll{animation:roll 1.4s cubic-bezier(.16,1,.3,1) both}
-.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
-.flick{transform-box:fill-box;transform-origin:bottom;animation:flick 1.6s ease-in-out infinite alternate}
-.march{animation:march 1.2s linear infinite}
-.bob{animation:bob 3.2s ease-in-out infinite alternate}
-.wig{transform-box:fill-box;transform-origin:center;animation:wig 4s ease-in-out infinite}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes in{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
-@keyframes drop{from{opacity:0;transform:translate(-8px,-14px) rotate(-6deg)}to{opacity:1;transform:none}}
-@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
-@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
-@keyframes roll{from{transform:translateY(var(--from))}to{transform:none}}
-@keyframes ping{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
-@keyframes flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.06) skewX(-3deg)}100%{transform:scale(1.04,.95) skewX(2deg)}}
-@keyframes march{from{transform:translateX(0)}to{transform:translateX(-16px)}}
-@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
-@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-9deg)}95%{transform:rotate(7deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<g class="drop">
-<rect x="10" y="10" width="884" height="114" rx="18" fill="#22c55e"/>
-<rect x="5" y="5" width="884" height="114" rx="18" fill="#fffdf8" stroke="#17171a" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="166" viewBox="0 0 900 166" role="img" aria-label="Blog: https://adityadeore.vercel.app">
+<title>Blog: https://adityadeore.vercel.app</title>
+<style>@font-face{font-family:'PMono';font-weight:500;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'PDisplay';font-weight:800;src:url(data:font/woff2;base64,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) format('woff2')}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.roll{animation:roll 1.5s cubic-bezier(.16,1,.3,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.float{animation:float 5s ease-in-out infinite alternate}
+.drift{animation:drift 2.6s linear infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
+.dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 2.6s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes roll{from{transform:translateY(var(--from))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translate(4px,-10px) rotate(5deg)}}
+@keyframes drift{to{transform:translateX(var(--p))}}
+@keyframes ping{0%{opacity:.8;transform:scale(1)}80%,100%{opacity:0;transform:scale(3)}}
+@keyframes breathe{to{transform:scale(1.07)}}
+@keyframes dash{from{stroke-dashoffset:var(--len)}}
+@keyframes blink{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card0"><rect width="884" height="150" rx="24"/></clipPath></defs>
+<g transform="translate(8 8)">
+<rect class="fade" style="animation-delay:0s" x=".75" y=".75" width="882.5" height="148.5" rx="24" fill="#f7f5ef" stroke="#e2ddd1" stroke-width="1.5"/>
+<g clip-path="url(#card0)"><circle class="pop" style="animation-delay:.2s" cx="884" cy="150" r="104" fill="#ffb21e"/><g transform="translate(838 108)"><path class="spin" d="M0 -18Q0 0 18 0Q0 0 0 18Q0 0 -18 0Q0 0 0 -18Z" fill="#0e0e11"/></g></g>
+<text class="up" style="animation-delay:0.05s" x="36" y="46" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="11" letter-spacing="1.4" fill="#5c8f00">BLOG</text>
+<text class="up" style="animation-delay:0.1s" x="36" y="88" font-family="'PDisplay','Arial Black',sans-serif" font-weight="800" font-size="26" letter-spacing="-0.5" fill="#141416">Notes on building, shipping and learning in public</text>
+<text class="up" style="animation-delay:0.15s" x="36" y="118" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="12" fill="#54514b">adityadeore.vercel.app ↗</text>
 </g>
-<g class="wig"><rect x="30" y="34" width="56" height="56" rx="14" fill="#22c55e" stroke="#17171a" stroke-width="2"/><path d="M45 50h26M45 60h26M45 70h16" stroke="#141417" stroke-width="3" stroke-linecap="round"/></g><text class="up" style="animation-delay:0.05s" x="106" y="60" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#17171a">Notes on building, shipping and learning in public</text><text class="up" style="animation-delay:0.10s" x="106" y="86" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#2f9bff">adityadeore.vercel.app ↗</text>
 </svg>

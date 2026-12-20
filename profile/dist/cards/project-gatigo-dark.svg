@@ -1,35 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="220" viewBox="0 0 300 220" role="img" aria-label="GatiGo: Women-first ride-hailing platform">
-<title>GatiGo: Women-first ride-hailing platform</title>
-<style>
-.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
-.in{animation:in .5s ease-out both}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
-.drop{transform-box:fill-box;transform-origin:center;animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
-.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
-.roll{animation:roll 1.4s cubic-bezier(.16,1,.3,1) both}
-.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
-.flick{transform-box:fill-box;transform-origin:bottom;animation:flick 1.6s ease-in-out infinite alternate}
-.march{animation:march 1.2s linear infinite}
-.bob{animation:bob 3.2s ease-in-out infinite alternate}
-.wig{transform-box:fill-box;transform-origin:center;animation:wig 4s ease-in-out infinite}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes in{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
-@keyframes drop{from{opacity:0;transform:translate(-8px,-14px) rotate(-6deg)}to{opacity:1;transform:none}}
-@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
-@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
-@keyframes roll{from{transform:translateY(var(--from))}to{transform:none}}
-@keyframes ping{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
-@keyframes flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.06) skewX(-3deg)}100%{transform:scale(1.04,.95) skewX(2deg)}}
-@keyframes march{from{transform:translateX(0)}to{transform:translateX(-16px)}}
-@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
-@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-9deg)}95%{transform:rotate(7deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<g class="drop">
-<rect x="10" y="10" width="284" height="204" rx="20" fill="#3a3a44"/>
-<rect x="5" y="5" width="284" height="204" rx="20" fill="#2f9bff" stroke="#3a3a44" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="252" viewBox="0 0 300 252" role="img" aria-label="GatiGo (LIVE): Women-first ride-hailing platform">
+<title>GatiGo (LIVE): Women-first ride-hailing platform</title>
+<style>@font-face{font-family:'PDisplay';font-weight:800;src:url(data:font/woff2;base64,d09GMgABAAAAAAT8ABAAAAAACgwAAASfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgXoccgZgP1NUQVRWAFQRCAqEVIQJCxQAATYCJAMkBCAFhjAHIAwHG5cIyB6FceNT4nKJi+9We4maEg/J2ueb2T1AVAX0hOjOrmzqOL7CAunG17MDVNX/5+u091NIUymwOiVSKJosIBbaw1m3df8D6MK+597pv9+2BbSOKaGxr6Fr0RjDNlgvkQL71LBlEygKKMGySFIOLGDOEnbB+tolfTIItAJSCoVQp0EINJtFR9qgNuIQeaOVGIRIJdT+F4jrDs8gBCMQSk0apSfQLCQapR38cUeDAPVQ+8fJJZD1OKpHUgExblAfUsKpbDPWlxdIpFBuQxE6E4VJqb4SKSTV0wnaTywT3KHu0AIuJ3Vr61QY5Ky346Fsu6xOfkCGS+wG85VYrmc+ccPZ3i8ZY2pcBvKwUChztsAEkPdINQC2sz8xTgE9RCBb6uvKMmWJAIC1B4x2eGAzojj07wflXbQBCMjO3AJMihBCowK9/LAI6bbLOwsBCxeIbkQSC13dBELSuFiBQhJNxSQQQkaPDiAgWrSDBEjBPsPfGqBVo1TarFUPJ6ImpcfcQbtst7ngeEPQru8ATaAbaMQz4DcGgV4ZUkc2XuKqRYti/KM70lpbV42MoIWjjjRs9fCxGfi+R69CVw0NQTX88GXY6tePs0JRG82HQi8MDVXSmMcRzfHrpxPrPavsxpnkqv2PR3pAFWyTEbprJDN0z4eh6tXXb59Pq8o/csXpOgHV3bCAlnImvbAJqqGhqtX3R9HCkXehq94spuuqQ6j5cNjx22nBHwpaNKtuhq2+ngRHnjSveocWvg9b/RaqN/oI20Kdfou7omRhZd0cil3ckaZjFGnCt5P9aW/zmWpyXrOWHW/d+qqk5OXqEJ8nYcGXQXQkPoS1u6IIbkaUrc/Jl1PLS+Q5jYk3nnQz4lIYRemP/89aW/zyj6wIj6VaO+jUXtyWR9L6a5nr2EHSmLjhXfqcFHesMfFiOzLjpV++vSjnJKTbQNx5MBqobdZZItXsxkbVrNlCq3W2SDWrsVkzew5fS+R9S1LQWSnagqIcSFrPsAttENZ6srpt4L2BNIf9DXFbdfW++YvnP86JyulJOrb1pxI8R8iBefOB5KWB+XOBkPP8Ua9xNPKl8YBlwL/8YUPcJqx7f+LQ2eYo4f9gv+I7fGgzHAZ8/dTy9T/rf4o/p9gE1EsQ/AbrwR7xv6VTIM76prwPG3Pc4qyAvMhEVUH8StTsACy2QSt6ITQ5L9BhgdObC4E2T9OOsgnv4pWM4Uh4MLXHBSxc8We47Mc6hxzT1NsHrwgGCVkMrZZhajaPTbrFY4tGrffQIxy7OHkMaNWPhsmFoDIDwaOVnFO/DtV6dCB0q+bQo0s3goXo79E+0YvxcqWzOMh5WsDpbdVVA03CieDol7n5ZuFhLzOpvJ6q4uBB7+80CENDRkVFI9ClE8FJem+velRkPGQMDGQdHKbhKtWFio7HgYanUyPgu8ngjOwEGwe7v4sPNcmDnoTJbkyegMkT1XsVnFxm8jyNH0M/boIOg9fA0ZeFyVqHXmqH+GV8T0/OJ/BjiuBcBBcvPgoKCz2l3XzakFnvAIoMhL9fz+MRsfDirWaiaNtEvJgfR1ttTysUv0b/l85/LQAAAA==) format('woff2')}@font-face{font-family:'PSans';font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'PMono';font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAALAABAAAAAABgAAAAJnAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwATBEICoEwgRYLDAABNgIkAwwEIAWEKAcgDAcbxgQR1ZvVyL464A2pT/4GFBbXKOhIYzG8qAKMzvXv7DvmwTHGw/Pr6M99M7P7aSXYoW/7SG5gIiLdvrPa4mhuA1L5iEtiS5jnF9/8HsmNGgid/gfw5x0A9Z3fhY2w/yZvcf0EjSDURJrGZbN+i54PKIL3ERvwbOdFHFBAlLoNi0/CRQxDxDCGHMODRARqAZIQciFQQyutxKQps+aqJocqgaAuukjkaYOtq/ZuVweUrTwtjH8KUhkszKx/IJYbEONIVAcQADBjAh6YbH5WXvlWVh692olTPpC6pM+0UwihmoRGEjpJBzZs3BvYtHfV1qgrNJLLhBT1QCBBFPGPeCQtBAkZGskEGskNQw3VJMlk080yv0o0KsxN110uABCiSnVBAWogR08MBuSA6Be1apXUrlnUVovBmrGFakRtNfKaINfM8Wsur7noxLvmxz60XVJz6fLPl1ZOfNFuRbtfsNLqlYdbHF55ZFJs2+etB8ZS32982rH3x/l6c4dO6sy9sOf71pufgEAaks9e/3jZirqj/lfLst/48vr0UXz5/PLPkTqnhdlPSiQQ/AGmhUR+sxrBSUdaaLHlVtump0DhYDVXSgQAyCTUVJaJvDrufF0g9HADJHWcB5kRdmZzDgotzFdKdNPHE9TSoTCF0ISpK9T42npqQDknEY5XgENNd5xpFz24lgrWHPwc67jYJXHS0pk7ygtN7qJ+u9/roTmLtb+IY87jpAtxfqEjU6NokKSfPAFC/e4w0PVgeIwonGOeGE4BLR2oJJfeqqoA0mLe6UgNypE2TaLOg6qd7Gat4tr+vO95Jfs3plw=) format('woff2')}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.roll{animation:roll 1.5s cubic-bezier(.16,1,.3,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.float{animation:float 5s ease-in-out infinite alternate}
+.drift{animation:drift 2.6s linear infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
+.dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 2.6s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes roll{from{transform:translateY(var(--from))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translate(4px,-10px) rotate(5deg)}}
+@keyframes drift{to{transform:translateX(var(--p))}}
+@keyframes ping{0%{opacity:.8;transform:scale(1)}80%,100%{opacity:0;transform:scale(3)}}
+@keyframes breathe{to{transform:scale(1.07)}}
+@keyframes dash{from{stroke-dashoffset:var(--len)}}
+@keyframes blink{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card0"><rect width="284" height="236" rx="22"/></clipPath><clipPath id="b1"><rect x="10" y="10" width="264" height="116" rx="16"/></clipPath><clipPath id="w2"><rect x="130" y="95.5" width="110" height="13"/></clipPath></defs>
+<g transform="translate(8 8)">
+<rect class="fade" style="animation-delay:0s" x=".75" y=".75" width="282.5" height="234.5" rx="22" fill="#151518" stroke="#29292e" stroke-width="1.5"/>
+<g class="pop" style="animation-delay:.05s"><rect x="10" y="10" width="264" height="116" rx="16" fill="#c8f25a"/></g>
+<g clip-path="url(#b1)"><circle class="breathe" cx="244" cy="26" r="50" fill="#0e0e11" fill-opacity=".16"/></g>
+<text class="pop" style="animation-delay:0.05s" x="30" y="104" font-family="'PDisplay','Arial Black',sans-serif" font-weight="800" font-size="70" fill="#0e0e11">G</text>
+<g class="pop" style="animation-delay:0.10s"><g transform="translate(250 34)"><circle r="14" fill="#0e0e11"/><path d="M-4.48 4.48L4.48 -4.48M-2.8 -4.76H4.76V2.8" fill="none" stroke="#fbfaf5" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text class="up" style="animation-delay:0.15s" x="18" y="154" font-family="'PDisplay','Arial Black',sans-serif" font-weight="800" font-size="18" fill="#f4f2ec">GatiGo</text>
+<text class="up" style="animation-delay:0.2s" x="18" y="175" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="400" font-size="12" fill="#a9a69f">Women-first ride-hailing platform</text>
+<rect class="pop" style="animation-delay:0.25s" x="222.8" y="206" width="43.2" height="19" rx="9.5" fill="#c8f25a"/>
+<text class="fade" style="animation-delay:0.35s" x="231.8" y="218.92" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="9.5" letter-spacing="0.8" fill="#0e0e11">LIVE</text>
 </g>
-<g class="pop" style="animation-delay:.2s"><rect x="24" y="24" width="64" height="24" rx="12" fill="#17171c" stroke="#3a3a44" stroke-width="2"/><circle cx="40" cy="36" r="4.5" fill="#22c55e"/><circle class="ping" cx="40" cy="36" r="4.5" fill="#22c55e"/><text x="50" y="40.5" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="800" fill="#f4f2ec">LIVE</text></g><g class="bob" style="animation-delay:0.0s"><g class="pop" style="animation-delay:0.25s"><svg x="224" y="22" width="42" height="42" viewBox="0 0 24 24" style="color:#ffffff"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10 2h4m7 6l-2 2l-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10L3 8m4 6h.01M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2m14-2v2"/></g></svg></g></g><text class="up" style="animation-delay:0.05s" x="24" y="100" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="-0.5" fill="#ffffff">GatiGo</text><text class="up" style="animation-delay:0.10s" x="24" y="124" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#ffffff">Women-first ride-hailing platform</text><line x1="24" x2="270" y1="168" y2="168" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 4"/><text class="up" style="animation-delay:0.40s" x="270" y="192" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="end">gatigopink.in ↗</text>
 </svg>

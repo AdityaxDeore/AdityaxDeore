@@ -7,8 +7,10 @@ on:
   push:
     branches: [master]
     paths:
-      - "profile/profile.config.json"
+      - "profile/data/profile.json"
       - "profile/src/**"
+      - "profile/templates/**"
+      - "profile/package.json"
       - ".github/workflows/update-profile.yml"
 
 permissions:
@@ -27,18 +29,29 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
+          cache-dependency-path: profile/package-lock.json
+
+      - name: Install
+        working-directory: profile
+        run: npm ci
+
+      - name: Self-check
+        working-directory: profile
+        run: node --test
 
       - name: Regenerate README and cards
         env:
           # Add a PROFILE_TOKEN secret (classic PAT, read:user) to count private contributions.
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
-        run: node profile/src/generate.mjs
+        working-directory: profile
+        run: node src/index.mjs
 
       - name: Commit if changed
         run: |
           git config user.name "profile-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add README.md profile/dist
+          git add README.md profile/dist profile/data
           git diff --cached --quiet || (git commit -m "chore: refresh profile stats" && git push)
 
   snake:

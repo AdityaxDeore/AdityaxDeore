@@ -1,35 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="225" height="100" viewBox="0 0 225 100" role="img" aria-label="GitHub">
-<title>GitHub</title>
-<style>
-.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
-.in{animation:in .5s ease-out both}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
-.drop{transform-box:fill-box;transform-origin:center;animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
-.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
-.roll{animation:roll 1.4s cubic-bezier(.16,1,.3,1) both}
-.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
-.flick{transform-box:fill-box;transform-origin:bottom;animation:flick 1.6s ease-in-out infinite alternate}
-.march{animation:march 1.2s linear infinite}
-.bob{animation:bob 3.2s ease-in-out infinite alternate}
-.wig{transform-box:fill-box;transform-origin:center;animation:wig 4s ease-in-out infinite}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes in{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
-@keyframes drop{from{opacity:0;transform:translate(-8px,-14px) rotate(-6deg)}to{opacity:1;transform:none}}
-@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
-@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
-@keyframes roll{from{transform:translateY(var(--from))}to{transform:none}}
-@keyframes ping{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
-@keyframes flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.06) skewX(-3deg)}100%{transform:scale(1.04,.95) skewX(2deg)}}
-@keyframes march{from{transform:translateX(0)}to{transform:translateX(-16px)}}
-@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
-@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-9deg)}95%{transform:rotate(7deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<g class="drop">
-<rect x="9" y="9" width="210" height="85" rx="16" fill="#17171a"/>
-<rect x="5" y="5" width="210" height="85" rx="16" fill="#181717" stroke="#17171a" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="82" viewBox="0 0 225 82" role="img" aria-label="GitHub: AdityaxDeore">
+<title>GitHub: AdityaxDeore</title>
+<style>@font-face{font-family:'PSans';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAS8ABAAAAAACRgAAARiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbghocSgZgP1NUQVRaAEwRCAqEYIN4CxYAATYCJAMoBCAFhDIHIAwHG4AHyJ4DbqzxCNbkVJSYpIoKfZvHw//v922f8+6ISpykglidiIbuERLNokom/kWpngmdRfvPh8+rer86qQbEFBwNZJ7m5F0e+L93988o0U7+AwwsH2OYb9PtcSCd9PV/ofzu6e+d/orC6XMDFmCgeTzXu2wNSueyLqEAw2ljTOBNaaIJBWINYxe4hJ8q0A1IKRShVZsQ6LSvBVUvqmhAUG8op4HbiGPUcJv3Cjq4oaAmSDNDzhhOByed0QqJk0DMRYd28e0S7dJNFJ4Zx1gbYJYQW4+UFurTnBTG2a5wY3uZMbSgMrdyVAuIgshMOi2LI7kVo9VNCFvVjqWo5WByXlxgbl2LuSjpf9mS0VKUm+BFyIi82ZlvP9OSgFQQ+E+cNCrrcQbFxNKZph3Q/skFQBwASpO+B+ZZCKFdhWFGWCFZGfhhJAXujRQCIYiJ0KshOZBY5ESqkjLKBRAIQdSyBRDIKJUVSGY1BrqEsg06tUvpoj5KYoALKSTUr7/Va+vl9TwneQshAn2gEwyDLnwB/wHd6AaEkIGQQopqt3M/RdmMURYWQ6e9e0bGPn9vPv3hw4eNFvsePXpkNu3BA4zRZcVTHz8mhRbEGg/+vDEfbklZ05ZDLWgrSjvt0aMoM3QCYL67XT4MPIVie9DUt3zs2KVMLU2GwypqtzQZc9d8+uXgxgMPzLCBKIDQwjhmdnnsMzFrM+8e6jY2lw5rMoydrBpjfgxPXyV2jsOtxKM7G7//2NcUf+j88AfFmyaoDtpobN2zOlvyDX4FQ04MVX/dtkX97eSwkdym5ra1uqsL77XvP73OyWMhFqHfXYqDCvNw1NSDU/HYvnt0Tnl7su3e/4tvXSK7ki+1j8rrH3d7/DAcawwmdx5ee9gsdqVvUCjS1okdLU1ia8YarTZj/aA2TLtOdSHk13Vj+I1VpiXyICXdbot9yJUdrWah77evXgCTMr+jt+vEpMvUaoMwWlaoTs/ga2bT139K7Iej5h6ejcavyyUXafzNiJys8HDXEIFkcEgmbPv/slrq0zJa6rKyAUhPT68DSQWNVh1/JnAH4iqdQFCcLoLMXW9YZ/wzMTIB/B00eQ7aduX/hv99HLaZ/AGVBMG/ByP7FuS/kEqs5TqzHFJC/0+e/bSoNE3LcaIrD/HfOaSfJkYDFeA+gk6XIS8tIL0S6PFBz0lNwdOQUsK0D5TU6xelsmpDeWmntNikI7eaVhdDCLqdh5QENpIoKVx4UVKZGKXkwEInyAW+nBN6Wr10Sgl6aSj1i5XAQFDty0sGtXYf9angMIx6DO2359HTGNCMoSSnICilI2BwIvvAmi7n8JT0dHwkiBIjRqx0ckqCSEm2DKOS9YM+sKRH++vUq1QvfQ1YXX05kUYvrpdon8J8egZDcXt3+ohbJ5TER0MJxpSM7lSDo6fC6O+ZmUskUNCfyukjZAYZyjXgpYkWjTIVRH2i9N+2MRolavGiKWcOhjJiSWoexE7hjaj7Sj0C) format('woff2')}@font-face{font-family:'PMono';font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAAVAABAAAAAACcwAAATkAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAdBEICodMhg8LIAABNgIkAzwEIAWEKAcgDAcb2wdRlFHOFci+LLCNyWM3jDemRR3HDFs8sZ5mUz7TqHiLxk0LhX6UwpOxHHswvQ2er7z/zr2dpJLugYy8qlmBXlJr6GGotXYfCq1prkTC4MkCSwAYoHvCIkk9N+Em9Igmdy18tYzDwL3+L/MvnNbT+f0PAAx7/vUyr5PEHP6lCA7STwENE8TxuhEbNeyd+v/v5+q789C207X+ENfW8pLo25+ZNRMg0SBS6WSVZBoXkVCsEeGw3eAgXPm7D4gAeQAAxUMwCD4BQohDyEteBAEsZYSQLt3Gr3DhAeQKQABLE02WhfPpTtyaCAAyZNCI4rEw3YCdZM58TocLEAIeAGEuQJHidE9HyD980I06AtAb7S/jKFQHoBARiguH9hqAB3R06qycJNx7S6oC5NinDGg1fQtUYEcQQhQoglCVD7R8urwlwMxjdJIfoQgbBkGlAAAEUADx5R/II9ARAFDAAEVYEQCRE6gUX96KR0dtDIFiYW3r9GKCyaPj/3T3nHTcEQftt8/uhJAgSK7yo8qg3NULgZQFsghQAigCAKhjywUJKoLfUhjlsWVd8XylrC2Ur1jhEvnyuPFurB1mh4z2Djup2O5kBee7TakUGieTdpjblBGTSFs7dCNJZJyTxEu78XEJm8lsIKJWbO04OQzLWIT4xURPyhUzTbUyTJy3iJLvsz8nUHA5j6QgT7/NbXpW2iWToylKp5MwPDBk1sqrjo3LxcmT6pzvcEPuc2CnzJoXkBZjxUWIuVqNncNtMtrk9TazUHRuqbje69Po+T67WGx6vohGq7d5fS1slFzaKm32kusHzyVx3226S3yn9tHPVs6ZW/vw6SZlAbsFr38FBuXm+j1/8vL2cY+ZDEBTUSSoLDcR2J0OjCI4UcA7HHMg/9zv0CCV1RgsC0U5reQF9+Wz3AddejNshdqe2srAIMzMy1IBEcgVzGX6xBLjiBe90M32JQc+XE3JRXhNhNtjpeHt7JlhNXj7RrHWIhdrnOUqQk/BODhFaketimLUXj6ON7WVbpKi3TnZcKjJLXkq1h9vnu3V6VbFkIkYBwdsDC+J+Odp0tWk87Dg7Q9L7bBNF6F2fJRoasM6CgvZiFG8qf11kTbmKXsUnDAZd8Wt7HuI1WpqI+PLjVKT1FDVYE9pjua4UHQPmJEZvdVKYcY83L8059DXpEzNlsxZSO0HwSseaxxz9W9b1PjVzAsPXPG8X2qgbrv+Q4sWf5fZ28ily/1ePfYPbSj91bHhFzcbbff6l9yQNB0XP50kfiM+bpoSrYYTCMhXoCmLgYEIu47Jdx8BtJm3tdCq+fj8bf6HVvMb4N3LswfRxd8+/3NrVXWE+QkEKAAClsKsIxZYL7EKhBDnH+LvAJLwAmX6lPGkwiBCHpJ/KQN8QoD87CDkCsG5lzMo4NiIQbwIuMPXhifU8stT8nGRZ2hlOe0t83xKeecG1JBpEMhDJQw+vRjkp9v7FsADDLJgYJgGthg6BWdCsFGZHcMHJioksq1hZqtpvUlIYdrAi2LlQno7vOP1AlX5LFWQUZCXrzZOyVBT6Tx4xhJeT8dYA0xUitLOloWlk/UP5G8hc4mHeh2AMMJZO82tLagEHHSnhp0t2cJ6Exk786StpY2irCyJsvhzO6wMzoIhe8NSs3+PxVkJJctNARCqb0ju5m0BAAAA) format('woff2')}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.roll{animation:roll 1.5s cubic-bezier(.16,1,.3,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.float{animation:float 5s ease-in-out infinite alternate}
+.drift{animation:drift 2.6s linear infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
+.dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 2.6s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes roll{from{transform:translateY(var(--from))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translate(4px,-10px) rotate(5deg)}}
+@keyframes drift{to{transform:translateX(var(--p))}}
+@keyframes ping{0%{opacity:.8;transform:scale(1)}80%,100%{opacity:0;transform:scale(3)}}
+@keyframes breathe{to{transform:scale(1.07)}}
+@keyframes dash{from{stroke-dashoffset:var(--len)}}
+@keyframes blink{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card0"><rect width="209" height="66" rx="33"/></clipPath></defs>
+<g transform="translate(8 8)">
+<rect class="fade" style="animation-delay:0s" x=".75" y=".75" width="207.5" height="64.5" rx="33" fill="#f7f5ef" stroke="#e2ddd1" stroke-width="1.5"/>
+<g class="pop" style="animation-delay:0.05s"><circle cx="33" cy="33" r="21" fill="#141416"/><svg x="22" y="22" width="22" height="22" viewBox="0 0 24 24" style="color:#f7f5ef" fill="#f7f5ef"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></g>
+<text class="up" style="animation-delay:0.05s" x="64" y="30" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="14" fill="#141416">GitHub</text>
+<text class="up" style="animation-delay:0.1s" x="64" y="47" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="9.5" fill="#8a867d">AdityaxDeore</text>
 </g>
-<g class="wig" style="animation-delay:0.5s"><g><svg x="22" y="22" width="26" height="26" viewBox="0 0 24 24" style="color:#ffffff"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></g></g><text class="up" style="animation-delay:0.05s" x="58" y="42" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#ffffff">GitHub</text><text class="up" style="animation-delay:0.10s" x="22" y="74" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">AdityaxDeore</text>
 </svg>

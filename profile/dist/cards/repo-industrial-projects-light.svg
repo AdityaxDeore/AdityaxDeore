@@ -1,35 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="160" viewBox="0 0 300 160" role="img" aria-label="Industrial_Projects">
-<title>Industrial_Projects</title>
-<style>
-.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
-.in{animation:in .5s ease-out both}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
-.drop{transform-box:fill-box;transform-origin:center;animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
-.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
-.roll{animation:roll 1.4s cubic-bezier(.16,1,.3,1) both}
-.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
-.flick{transform-box:fill-box;transform-origin:bottom;animation:flick 1.6s ease-in-out infinite alternate}
-.march{animation:march 1.2s linear infinite}
-.bob{animation:bob 3.2s ease-in-out infinite alternate}
-.wig{transform-box:fill-box;transform-origin:center;animation:wig 4s ease-in-out infinite}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes in{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
-@keyframes drop{from{opacity:0;transform:translate(-8px,-14px) rotate(-6deg)}to{opacity:1;transform:none}}
-@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
-@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
-@keyframes roll{from{transform:translateY(var(--from))}to{transform:none}}
-@keyframes ping{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
-@keyframes flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.06) skewX(-3deg)}100%{transform:scale(1.04,.95) skewX(2deg)}}
-@keyframes march{from{transform:translateX(0)}to{transform:translateX(-16px)}}
-@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
-@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-9deg)}95%{transform:rotate(7deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<g class="drop">
-<rect x="10" y="10" width="284" height="144" rx="18" fill="#f59e0b"/>
-<rect x="5" y="5" width="284" height="144" rx="18" fill="#fffdf8" stroke="#17171a" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="174" viewBox="0 0 300 174" role="img" aria-label="Industrial_Projects: Industrial projects for Logic Building batch, pushed 2 mo ago">
+<title>Industrial_Projects: Industrial projects for Logic Building batch, pushed 2 mo ago</title>
+<style>@font-face{font-family:'PMono';font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAAUMABAAAAAACZQAAASwAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAgQQRCAqHaIZSCxoAATYCJAMaBCAFhCgHIAwHG84Ho6KMTCrJ/vqAymGKdPwhVjQGqUtxsjTLdEIszSty5z7KO1/19NU9McX8/NNwYTSG7gb/T3P5575JttmZApKqLOvWAbrKurrajc2qGoMa6JOQAKjJFX7Q83sHuWTSuArbb8Yf8HbgBnvYwPEmaCYPPDf7LZCAoggmxlHaLVzgB7TW8wl2LKEKVwEZ+dUvkC4rzP+nVyuxOKEhFIE39l2jBpoqh2c9/v97p///2tSJwjGxE1iWYSe6tV8blw2bg9YGCjSPx+ZOtAEXZQUedaLAWnWbIaZdMbkId4JAKQAwRmJSooQIeK22mlU1+eWwUAS4OwABr5/LbODV1YvNgS5YDsCMisK14B8xbFsEAfPqYvWQYBYY8nxlWTlXAPCITHd0ffsce2eNdjLr+ukVLLe30GkekYSBWoL13tFmaBmYBWwt1Y5ZFUituRyxoBIABAygRP9Af6wDgAEHas0hzJLaBjT6TnMkOkUgcLwi5VTNOnWPYvB9eR+B+3l5utjbJb6caLwKzFK7NgKqgFqgHwAQAQAxQ6+R3Ag60/KkTTF0lA9qoP2E0pb60s3sXsqlfBWK+wKfPp8VVuhQHIUCnkPIOmhlsMVhZGKvMny0bJbqDUHMl41eOhHz8iMFzUOpz4zrWpblD2mVIY8HrpPiDoeVEKX5jeJICxMkBUJj+gx0jOUqzbtUfSa6A1JFgSyMqhfAiR2ODXY1c6URikbhXtDqs1cKHRjkQQQcKS9fBkuAyEDrllSvu96rX0YvQJwzvEgwEFxhBQ6XDUQQdBRv5Dqo5wTxkhTJVwTxguxgcVlHwY9ia0iMFZM1bU1KZkU2ppyLl4l9pEDtJfDjlECegP87jN+GYfiXr9SqCwpbquuPosHe8FEfFbkwZ6iqTuvVKkZazdVr4nWSv5TOpUPZw75lnuFDcPyGfTvdxCxzQ1mqMMNXqN1yj6x2V/CF2VT5emhpjxTptTVbEPQWaZK3UGwfbVL7gemvldZ+C633BSNios/1N9TvR6n89HmlHWc3bdLiS7Lc2bxpJh8N/kTQUUxmD3A05trbYpjrANtZr6N8I/GCOkA/J/CX9AHqlcURDYzIS3K4bGKiVIPMzSVZDlaeUE9yPJEkYgdJC4hPW+3bttq22he4zQ4V7Z9/Ean0k28xmuPojlk8pTVjEq+jWEOa5cbz8i5cSmkwms+2M0xHBrd0fL7byMciLs5t9zJVRNgQJaa1lc7WxzMF6bRij2ct8OE3xCMdtRNyRcXk/8S538C7p3vH6BZvH/9p4s5pa9FPyDEz9H8PDAFAv23sYxYfqeupVWx9GiquGKNQLlYCIFBqV+JYbtZ2joEg4yjOA/d8rUQy7InIlDsSOeN6WiNYFGtWKcwZFMoQlOqmeEypxyso/t9Wshgs6NZJ1SXHAFWHVroCJkOrQZ2qmFo1azEgl2kAp4+qVZd+Bbp16RbE45WoDyC1PmuBCEFERYvhYeTiMOvhpaiZDuqg6pvhtGiKlmJetx6j+m4QskBEIo9FeQc361jLU6wvQ22wVZ/rYQ0y1NK19qGsnjVBm96jHy0srFkrmDpIE6K/cLfwDr2G7x7wmsNX7w4IQJLPA140AAA=) format('woff2')}@font-face{font-family:'PDisplay';font-weight:800;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'PSans';font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.roll{animation:roll 1.5s cubic-bezier(.16,1,.3,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.float{animation:float 5s ease-in-out infinite alternate}
+.drift{animation:drift 2.6s linear infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
+.dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 2.6s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes roll{from{transform:translateY(var(--from))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translate(4px,-10px) rotate(5deg)}}
+@keyframes drift{to{transform:translateX(var(--p))}}
+@keyframes ping{0%{opacity:.8;transform:scale(1)}80%,100%{opacity:0;transform:scale(3)}}
+@keyframes breathe{to{transform:scale(1.07)}}
+@keyframes dash{from{stroke-dashoffset:var(--len)}}
+@keyframes blink{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card0"><rect width="284" height="158" rx="22"/></clipPath></defs>
+<g transform="translate(8 8)">
+<rect class="fade" style="animation-delay:0s" x=".75" y=".75" width="282.5" height="156.5" rx="22" fill="#f7f5ef" stroke="#e2ddd1" stroke-width="1.5"/>
+<circle cx="24" cy="30" r="4" fill="#0f9f88"/>
+<text class="up" style="animation-delay:0.05s" x="36" y="34" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="10" letter-spacing="0.8" fill="#8a867d">22 OCT 2026</text>
+<g class="pop" style="animation-delay:0.10s"><g transform="translate(254 30)"><circle r="12" fill="#141416"/><path d="M-3.84 3.84L3.84 -3.84M-2.4 -4.08H4.08V2.4" fill="none" stroke="#f7f5ef" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text class="up" style="animation-delay:0.15s" x="22" y="68" font-family="'PDisplay','Arial Black',sans-serif" font-weight="800" font-size="17" fill="#141416">Industrial_Projects</text>
+<text class="up" style="animation-delay:0.2s" x="22" y="90" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="400" font-size="12" fill="#54514b">Industrial projects for Logic Building batch</text>
+<text class="up" style="animation-delay:0.25s" x="22" y="140" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="10.5" fill="#8a867d"></text>
+<text class="up" style="animation-delay:0.3s" x="262" y="140" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="10.5" fill="#8a867d" text-anchor="end">2 mo ago</text>
 </g>
-<rect class="sweep" x="24" y="24" width="38" height="8" rx="4" fill="#f59e0b" stroke="#17171a" stroke-width="1.5"/><text class="up" style="animation-delay:0.05s" x="24" y="60" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16.5" font-weight="800" fill="#17171a">Industrial_Projects</text><text class="up" style="animation-delay:0.10s" x="24" y="82" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12.5" fill="#55524c">Industrial projects for Logic</text><text class="up" style="animation-delay:0.15s" x="24" y="100" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12.5" fill="#55524c">Building batch</text><text class="up" style="animation-delay:0.20s" x="270" y="132" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#8a867e" text-anchor="end">pushed 2 mo ago</text>
 </svg>

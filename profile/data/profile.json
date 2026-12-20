@@ -4,49 +4,65 @@
   "title": "Full-Stack & AI/ML Developer",
   "tagline": "Building production apps, AI tools, and open source.",
   "location": "Pune, Maharashtra, India",
-  "colors": {
-    "blue": "#2f9bff",
-    "violet": "#8b5cf6",
-    "green": "#22c55e",
-    "amber": "#f59e0b"
+  "hero": {
+    "badge": "Open to internship · Jan 2027",
+    "site": "adityadeore.vercel.app",
+    "email": "adityadeoreofficial@gmail.com"
   },
   "now": [
-    "Shipping GatiGo, FinPilot & Clarity",
-    "Contributing to open source daily",
-    "Grinding DSA + AI/ML",
-    "Open to a full-time internship from Jan 2027 (remote/hybrid, 1 year)"
+    {
+      "label": "Building",
+      "text": "Shipping GatiGo, FinPilot & Clarity"
+    },
+    {
+      "label": "Open source",
+      "text": "Contributing to open source daily"
+    },
+    {
+      "label": "Learning",
+      "text": "Grinding DSA + AI/ML"
+    },
+    {
+      "label": "Looking for",
+      "text": "Full-time internship from Jan 2027 · remote/hybrid, 1 year"
+    }
   ],
   "experience": [
     {
       "role": "Technical Head",
       "org": "MLSC, PCCOE",
       "dates": "May 2026 – Present",
-      "note": "Leading the dev team; chapter sites, deployments & GitHub workflows"
+      "note": "Leading the dev team; chapter sites, deployments & GitHub workflows",
+      "featured": true
     },
     {
       "role": "Lead Developer",
       "org": "GatiGo Pink",
       "dates": "Mar – Oct 2026",
       "note": "Women-first ride-hailing for Kolhapur MIDC",
-      "url": "https://gatigopink.in"
+      "url": "https://gatigopink.in",
+      "featured": true
     },
     {
       "role": "AI/ML Intern",
       "org": "Personify Health",
       "dates": "Mar – May 2025",
-      "note": "Image classification models"
+      "note": "Image classification models",
+      "featured": false
     },
     {
       "role": "Web Development Associate",
       "org": "ITSA, PCCOE",
       "dates": "May 2025 – Jan 2026",
-      "note": ""
+      "note": "",
+      "featured": false
     },
     {
       "role": "Lead Architect & Developer",
       "org": "Metal Builds (Freelance)",
       "dates": "Jun – Jul 2026",
-      "note": "MedNest"
+      "note": "MedNest",
+      "featured": false
     }
   ],
   "education": {
@@ -69,179 +85,191 @@
       "name": "GatiGo",
       "status": "LIVE",
       "url": "https://gatigopink.in",
-      "description": "Women-first ride-hailing platform",
-      "icon": "lucide:car-taxi-front",
-      "color": "#2f9bff"
+      "description": "Women-first ride-hailing platform"
     },
     {
       "name": "FinPilot",
       "status": "LIVE",
       "url": "https://finpilot-livid.vercel.app",
-      "description": "AI finance copilot",
-      "icon": "lucide:wallet",
-      "color": "#8b5cf6"
+      "description": "AI finance copilot"
     },
     {
       "name": "Clarity",
       "status": "LIVE",
       "repo": "Clarity-Mental-Health-AI-assistance",
-      "description": "Student mental-wellbeing platform, SIH 2025",
-      "icon": "lucide:heart-pulse",
-      "color": "#22c55e"
+      "description": "Student mental-wellbeing platform, SIH 2025"
     },
     {
       "name": "Code Campus",
       "status": "LIVE",
       "repo": "Code-Campus",
-      "description": "Coding learning platform",
-      "icon": "lucide:graduation-cap",
-      "color": "#f59e0b"
+      "description": "Coding learning platform"
     },
     {
       "name": "ExamForge",
       "status": "LIVE",
       "url": "https://examforge-aditya-deores-projects-432fb748.vercel.app",
-      "description": "Teacher quiz & classroom app",
-      "icon": "lucide:clipboard-check",
-      "color": "#ff6b4a"
+      "description": "Teacher quiz & classroom app"
     },
     {
       "name": "Brain Tumor Detection",
       "status": "LIVE",
       "repo": "brain-tumor-detection",
-      "description": "ML scan classifier",
-      "icon": "lucide:brain",
-      "color": "#14b8a6"
+      "description": "ML scan classifier"
     },
     {
       "name": "LiveKata",
       "status": "WIP",
       "repo": "livekata",
-      "description": "Live polling · React + Go + Redis",
-      "icon": "lucide:radio",
-      "color": "#84cc16"
+      "description": "Live polling · React + Go + Redis"
     }
   ],
   "blog": "https://adityadeore.vercel.app",
+  "blogTagline": "Notes on building, shipping and learning in public",
+  "posts": [],
   "stack": [
     {
       "name": "Python",
       "icon": "simple-icons:python",
-      "color": "#3776AB"
+      "color": "#3776AB",
+      "group": "Languages"
     },
     {
       "name": "C++",
       "icon": "simple-icons:cplusplus",
-      "color": "#00599C"
+      "color": "#00599C",
+      "group": "Languages"
     },
     {
       "name": "JavaScript",
       "icon": "simple-icons:javascript",
-      "color": "#F7DF1E"
+      "color": "#F7DF1E",
+      "group": "Languages"
     },
     {
       "name": "TypeScript",
       "icon": "simple-icons:typescript",
-      "color": "#3178C6"
+      "color": "#3178C6",
+      "group": "Languages"
     },
     {
       "name": "Java",
       "icon": "simple-icons:openjdk",
-      "color": "#ED8B00"
+      "color": "#ED8B00",
+      "group": "Languages"
     },
     {
       "name": "SQL",
-      "color": "#336791"
+      "color": "#336791",
+      "group": "Languages"
     },
     {
       "name": "React",
       "icon": "simple-icons:react",
-      "color": "#61DAFB"
+      "color": "#61DAFB",
+      "group": "Web & App"
     },
     {
       "name": "Next.js",
       "icon": "simple-icons:nextdotjs",
-      "color": "#000000"
+      "color": "#000000",
+      "group": "Web & App"
     },
     {
       "name": "Node.js",
       "icon": "simple-icons:nodedotjs",
-      "color": "#5FA04E"
+      "color": "#5FA04E",
+      "group": "Web & App"
     },
     {
       "name": "Express",
       "icon": "simple-icons:express",
-      "color": "#000000"
+      "color": "#000000",
+      "group": "Web & App"
     },
     {
       "name": "Tailwind",
       "icon": "simple-icons:tailwindcss",
-      "color": "#06B6D4"
+      "color": "#06B6D4",
+      "group": "Web & App"
     },
     {
       "name": "Flutter",
       "icon": "simple-icons:flutter",
-      "color": "#02569B"
-    },
-    {
-      "name": "TensorFlow",
-      "icon": "simple-icons:tensorflow",
-      "color": "#FF6F00"
-    },
-    {
-      "name": "PyTorch",
-      "icon": "simple-icons:pytorch",
-      "color": "#EE4C2C"
-    },
-    {
-      "name": "Scikit-learn",
-      "icon": "simple-icons:scikitlearn",
-      "color": "#F7931E"
-    },
-    {
-      "name": "OpenCV",
-      "icon": "simple-icons:opencv",
-      "color": "#5C3EE8"
-    },
-    {
-      "name": "PostgreSQL",
-      "icon": "simple-icons:postgresql",
-      "color": "#4169E1"
-    },
-    {
-      "name": "MongoDB",
-      "icon": "simple-icons:mongodb",
-      "color": "#47A248"
+      "color": "#02569B",
+      "group": "Web & App"
     },
     {
       "name": "FastAPI",
       "icon": "simple-icons:fastapi",
-      "color": "#009688"
+      "color": "#009688",
+      "group": "Web & App"
     },
     {
-      "name": "Git",
-      "icon": "simple-icons:git",
-      "color": "#F05032"
+      "name": "TensorFlow",
+      "icon": "simple-icons:tensorflow",
+      "color": "#FF6F00",
+      "group": "AI / ML"
     },
     {
-      "name": "Docker",
-      "icon": "simple-icons:docker",
-      "color": "#2496ED"
+      "name": "PyTorch",
+      "icon": "simple-icons:pytorch",
+      "color": "#EE4C2C",
+      "group": "AI / ML"
     },
     {
-      "name": "Vercel",
-      "icon": "simple-icons:vercel",
-      "color": "#000000"
+      "name": "Scikit-learn",
+      "icon": "simple-icons:scikitlearn",
+      "color": "#F7931E",
+      "group": "AI / ML"
     },
     {
-      "name": "Firebase",
-      "icon": "simple-icons:firebase",
-      "color": "#DD2C00"
+      "name": "OpenCV",
+      "icon": "simple-icons:opencv",
+      "color": "#5C3EE8",
+      "group": "AI / ML"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "simple-icons:postgresql",
+      "color": "#4169E1",
+      "group": "Data & Ship"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "simple-icons:mongodb",
+      "color": "#47A248",
+      "group": "Data & Ship"
     },
     {
       "name": "Supabase",
       "icon": "simple-icons:supabase",
-      "color": "#3FCF8E"
+      "color": "#3FCF8E",
+      "group": "Data & Ship"
+    },
+    {
+      "name": "Firebase",
+      "icon": "simple-icons:firebase",
+      "color": "#DD2C00",
+      "group": "Data & Ship"
+    },
+    {
+      "name": "Git",
+      "icon": "simple-icons:git",
+      "color": "#F05032",
+      "group": "Data & Ship"
+    },
+    {
+      "name": "Docker",
+      "icon": "simple-icons:docker",
+      "color": "#2496ED",
+      "group": "Data & Ship"
+    },
+    {
+      "name": "Vercel",
+      "icon": "simple-icons:vercel",
+      "color": "#000000",
+      "group": "Data & Ship"
     }
   ],
   "socials": [
@@ -303,7 +331,10 @@
     }
   ],
   "footer": {
-    "text": "Let's build something together",
+    "lines": [
+      "Let's build something",
+      "together."
+    ],
     "ctas": [
       {
         "label": "Email",
@@ -329,6 +360,5 @@
     "obamify",
     "artcraft-all"
   ],
-  "excludeFromShipped": [],
-  "status": "Open to a full-time internship from Jan 2027, remote or hybrid"
+  "excludeFromShipped": []
 }

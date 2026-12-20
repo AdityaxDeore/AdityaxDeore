@@ -1,35 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="220" viewBox="0 0 300 220" role="img" aria-label="ExamForge: Teacher quiz &amp; classroom app">
-<title>ExamForge: Teacher quiz &amp; classroom app</title>
-<style>
-.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
-.in{animation:in .5s ease-out both}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
-.drop{transform-box:fill-box;transform-origin:center;animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
-.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
-.roll{animation:roll 1.4s cubic-bezier(.16,1,.3,1) both}
-.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
-.flick{transform-box:fill-box;transform-origin:bottom;animation:flick 1.6s ease-in-out infinite alternate}
-.march{animation:march 1.2s linear infinite}
-.bob{animation:bob 3.2s ease-in-out infinite alternate}
-.wig{transform-box:fill-box;transform-origin:center;animation:wig 4s ease-in-out infinite}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes in{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
-@keyframes drop{from{opacity:0;transform:translate(-8px,-14px) rotate(-6deg)}to{opacity:1;transform:none}}
-@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
-@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
-@keyframes roll{from{transform:translateY(var(--from))}to{transform:none}}
-@keyframes ping{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
-@keyframes flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.06) skewX(-3deg)}100%{transform:scale(1.04,.95) skewX(2deg)}}
-@keyframes march{from{transform:translateX(0)}to{transform:translateX(-16px)}}
-@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
-@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-9deg)}95%{transform:rotate(7deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<g class="drop">
-<rect x="10" y="10" width="284" height="204" rx="20" fill="#17171a"/>
-<rect x="5" y="5" width="284" height="204" rx="20" fill="#ff6b4a" stroke="#17171a" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="252" viewBox="0 0 300 252" role="img" aria-label="ExamForge (LIVE): Teacher quiz &amp; classroom app">
+<title>ExamForge (LIVE): Teacher quiz &amp; classroom app</title>
+<style>@font-face{font-family:'PDisplay';font-weight:800;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'PSans';font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'PMono';font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAALAABAAAAAABgAAAAJnAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwATBEICoEwgRYLDAABNgIkAwwEIAWEKAcgDAcbxgQR1ZvVyL464A2pT/4GFBbXKOhIYzG8qAKMzvXv7DvmwTHGw/Pr6M99M7P7aSXYoW/7SG5gIiLdvrPa4mhuA1L5iEtiS5jnF9/8HsmNGgid/gfw5x0A9Z3fhY2w/yZvcf0EjSDURJrGZbN+i54PKIL3ERvwbOdFHFBAlLoNi0/CRQxDxDCGHMODRARqAZIQciFQQyutxKQps+aqJocqgaAuukjkaYOtq/ZuVweUrTwtjH8KUhkszKx/IJYbEONIVAcQADBjAh6YbH5WXvlWVh692olTPpC6pM+0UwihmoRGEjpJBzZs3BvYtHfV1qgrNJLLhBT1QCBBFPGPeCQtBAkZGskEGskNQw3VJMlk080yv0o0KsxN110uABCiSnVBAWogR08MBuSA6Be1apXUrlnUVovBmrGFakRtNfKaINfM8Wsur7noxLvmxz60XVJz6fLPl1ZOfNFuRbtfsNLqlYdbHF55ZFJs2+etB8ZS32982rH3x/l6c4dO6sy9sOf71pufgEAaks9e/3jZirqj/lfLst/48vr0UXz5/PLPkTqnhdlPSiQQ/AGmhUR+sxrBSUdaaLHlVtump0DhYDVXSgQAyCTUVJaJvDrufF0g9HADJHWcB5kRdmZzDgotzFdKdNPHE9TSoTCF0ISpK9T42npqQDknEY5XgENNd5xpFz24lgrWHPwc67jYJXHS0pk7ygtN7qJ+u9/roTmLtb+IY87jpAtxfqEjU6NokKSfPAFC/e4w0PVgeIwonGOeGE4BLR2oJJfeqqoA0mLe6UgNypE2TaLOg6qd7Gat4tr+vO95Jfs3plw=) format('woff2')}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.roll{animation:roll 1.5s cubic-bezier(.16,1,.3,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.float{animation:float 5s ease-in-out infinite alternate}
+.drift{animation:drift 2.6s linear infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
+.dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 2.6s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes roll{from{transform:translateY(var(--from))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translate(4px,-10px) rotate(5deg)}}
+@keyframes drift{to{transform:translateX(var(--p))}}
+@keyframes ping{0%{opacity:.8;transform:scale(1)}80%,100%{opacity:0;transform:scale(3)}}
+@keyframes breathe{to{transform:scale(1.07)}}
+@keyframes dash{from{stroke-dashoffset:var(--len)}}
+@keyframes blink{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card0"><rect width="284" height="236" rx="22"/></clipPath><clipPath id="b1"><rect x="10" y="10" width="264" height="116" rx="16"/></clipPath><clipPath id="w2"><rect x="130" y="95.5" width="110" height="13"/></clipPath></defs>
+<g transform="translate(8 8)">
+<rect class="fade" style="animation-delay:0s" x=".75" y=".75" width="282.5" height="234.5" rx="22" fill="#f7f5ef" stroke="#e2ddd1" stroke-width="1.5"/>
+<g class="pop" style="animation-delay:.05s"><rect x="10" y="10" width="264" height="116" rx="16" fill="#2fd8bd"/></g>
+<g clip-path="url(#b1)"><circle class="breathe" cx="244" cy="26" r="50" fill="#0e0e11" fill-opacity=".16"/></g>
+<text class="pop" style="animation-delay:0.05s" x="30" y="104" font-family="'PDisplay','Arial Black',sans-serif" font-weight="800" font-size="70" fill="#0e0e11">E</text>
+<g class="pop" style="animation-delay:0.10s"><g transform="translate(250 34)"><circle r="14" fill="#0e0e11"/><path d="M-4.48 4.48L4.48 -4.48M-2.8 -4.76H4.76V2.8" fill="none" stroke="#fbfaf5" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text class="up" style="animation-delay:0.15s" x="18" y="154" font-family="'PDisplay','Arial Black',sans-serif" font-weight="800" font-size="18" fill="#141416">ExamForge</text>
+<text class="up" style="animation-delay:0.2s" x="18" y="175" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="400" font-size="12" fill="#54514b">Teacher quiz &amp; classroom app</text>
+<rect class="pop" style="animation-delay:0.25s" x="222.8" y="206" width="43.2" height="19" rx="9.5" fill="#5c8f00"/>
+<text class="fade" style="animation-delay:0.35s" x="231.8" y="218.92" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="9.5" letter-spacing="0.8" fill="#0e0e11">LIVE</text>
 </g>
-<g class="pop" style="animation-delay:.2s"><rect x="24" y="24" width="64" height="24" rx="12" fill="#fffdf8" stroke="#17171a" stroke-width="2"/><circle cx="40" cy="36" r="4.5" fill="#22c55e"/><circle class="ping" cx="40" cy="36" r="4.5" fill="#22c55e"/><text x="50" y="40.5" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="800" fill="#17171a">LIVE</text></g><g class="bob" style="animation-delay:1.6s"><g class="pop" style="animation-delay:0.25s"><svg x="224" y="22" width="42" height="42" viewBox="0 0 24 24" style="color:#ffffff"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14l2 2l4-4"/></g></svg></g></g><text class="up" style="animation-delay:0.05s" x="24" y="100" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="-0.5" fill="#ffffff">ExamForge</text><text class="up" style="animation-delay:0.10s" x="24" y="124" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#ffffff">Teacher quiz &amp; classroom app</text><line x1="24" x2="270" y1="168" y2="168" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 4"/><text class="up" style="animation-delay:0.40s" x="270" y="192" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="end">examforge-aditya-deores-projects-… ↗</text>
 </svg>

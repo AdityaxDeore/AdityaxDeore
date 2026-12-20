@@ -1,35 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="225" height="100" viewBox="0 0 225 100" role="img" aria-label="Instagram">
-<title>Instagram</title>
-<style>
-.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
-.in{animation:in .5s ease-out both}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
-.drop{transform-box:fill-box;transform-origin:center;animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
-.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
-.roll{animation:roll 1.4s cubic-bezier(.16,1,.3,1) both}
-.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
-.flick{transform-box:fill-box;transform-origin:bottom;animation:flick 1.6s ease-in-out infinite alternate}
-.march{animation:march 1.2s linear infinite}
-.bob{animation:bob 3.2s ease-in-out infinite alternate}
-.wig{transform-box:fill-box;transform-origin:center;animation:wig 4s ease-in-out infinite}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes in{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
-@keyframes drop{from{opacity:0;transform:translate(-8px,-14px) rotate(-6deg)}to{opacity:1;transform:none}}
-@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
-@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
-@keyframes roll{from{transform:translateY(var(--from))}to{transform:none}}
-@keyframes ping{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
-@keyframes flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.06) skewX(-3deg)}100%{transform:scale(1.04,.95) skewX(2deg)}}
-@keyframes march{from{transform:translateX(0)}to{transform:translateX(-16px)}}
-@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
-@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-9deg)}95%{transform:rotate(7deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<g class="drop">
-<rect x="9" y="9" width="210" height="85" rx="16" fill="#3a3a44"/>
-<rect x="5" y="5" width="210" height="85" rx="16" fill="#E4405F" stroke="#3a3a44" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="82" viewBox="0 0 225 82" role="img" aria-label="Instagram: @adi1yadeore">
+<title>Instagram: @adi1yadeore</title>
+<style>@font-face{font-family:'PSans';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAW4ABAAAAAACkAAAAVcAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgiQcSgZgP1NUQVRaAFQRCAqGfIYUCxYAATYCJAMoBCAFhDIHIAwHG6gIUVRyepL9OHBObzESYae1rVeZRjSNIVKjE67jt/gXz/+ztN3350+mbKOrUiWqqtbtOlACbIREI9eoWIzheITHJse/Z81rnSyMLMhyd+9qpOlBwB8kHh4u9d0GOY5IAjimJTx3p0hECrRICligCvz//97xowZNsHoNGoBF+kX+b6zbwk1jLupEEYbTAlmbIkp0AgdiAaVSm6jksK6IyHNfUnAMKBGzCFYviDHa3WY+xK37kyYI2pNqIwRd5JQFgjDg8F9wa6POW9ICfj64baiG2iuMtpgPQLXNrGzluPBQmQHxbcAH0fGGwydrvAd346ZabLwF9uGgzgd7Fyg3RmUQ8zbaJMrcxY4kWtl8D/+hTDRw+xJFt+G5vZtJ4DycF9Tbomwy6vxviTEZm30Zv0mifn3W0lxjBpQ3GPgR55MWHhwzQFXH9lfA/FezyAf0rLiBu1xEzAZcQ8cjtPuTYwDKBz/3OgohyPFNbkLlaO7zwzIolVQABBHSKjEQVFLADRQyhK5heAMcm5X2lZyWBRVBhWVG3nfYxfJYFHNjlgSckWm1Z2Blu+3AMWmAfAEaP15KhIoXzROuxHkk+fukMIbx8B3Y32WgfMKdO2j4XRhEpv0qUshKBjbh1rUQYcOBT7yNY6AxhG26dUs48e5dhGadu3Ur5tStW7C9fdu+yCEUrf8Z8HZAw4Bto5mVloojnDNMQxLthmovjnPxLmxli4BybkO7MIcPkkzDDMYO9bRu/Qa8hQl44HQszBkH5nNoNMNw7hEGLgF/x7AdtopBUFkFtrduDQQ31OPKGXYdn3g2XrDrxNVoIA1j44DvHO+DxuhnzQzyvQHjDTz+C8IfP8P6Zvlsi7R2YL+GubEdbBnW331kHDMvuVmYUF4hiT966wMRoRg/7EiZrW1ZzGhRx0zb658L1inC9mGEz7EOqqxcVzrq/PFG13ruiLm9o7PLswminB8Jxv1jzlQNoYIbHraGlVbokjr6T7f1u+kX38AfVCAfdq3fgI97dgP/Xhs5XDm0oqlXntv+//LZY0+8lsyaK3C2l8w3GoqXOMVCcZ9eRUs02uL5ffgwQfKF6+Ltr1QNHlPc2H/W3LCZ4X5Ky6h5lSL1UlHvdYM/MS7o7NL20p4cQlJ25N8dgV7DK5Bk5ambNsPkKVMZkm90b9+0abunjXdslEsOjj3LWGpzDNXUGItKSJgg+XPwOFQ2Wyfz40W9/1LHjq4nS8pNdTOA8Bt+umHIZC/Vp1S/TqpdKrM1FxANpc0eRxIWRy5cOFBnn3uBN2bonjrbMF/h89QkZXsPz1JfkNFQxvc8HL8kcv7sPob+y+51Q8IXyaWBl5ZwGakl+UVe67wTzm3qwhKXb1w6CzxnnX58OuDQCO4UspFPTp4xinv6OSTdfktZWUcnAATt3X/YicVS9+L/M50D8O/H2Gm06eK97V9EvWG+h0GB8G+wX38bYPxJ6Ae4/VqUJ/Vpnjk9z7hA8K3KNqGfegypJrSaOL2pzpaZQlh9t6WZAjAorhMX3JBzgV8BE8dNT3A59RcPHlvV28N49JxFsHFTZwFCcOyTjLN5yMX5AoThAhw3cDkX620qYDhnZSZn0YAiZ6KnlCGbDaUtpRrqTmcEnio/gBqPmtlZyeo9oIqImp6WDqWBBUWNlGoKCOVzHfSsLCJkS0MgZCiipUdJlStks+VRIig6J8y+E08LnqIjUOdoLScTOXKS8ojWKlY2/ZFXd0fIPCaSKwK/gdQdi+e1I1kZqCknOis4yaVjfZRPhIQNnBRbJVEoXbpSq+OkkEb52ZA+0WnmYJt+Y18iOhDtd/uUvcv/0T89GQAA) format('woff2')}@font-face{font-family:'PMono';font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAAT0ABAAAAAACWwAAASZAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICocEhW8LHAABNgIkAzQEIAWEKAcgDAcbpQdRVHFuIvviwCYyb8F8CBEoRgWO46KBYma7xbIY4Bltmf9L52tQX/v923N2H+1+QFABFVbMCsFF32sTlpHAmrA8EGrin8+z3kBOO2QGSQcFmabQL2fJU5c8gbhRl+sSYNNdx2Rsia1CE08QcqplSSXDoosRKI823/9l/oUb4D8b9v9/7/Td/1vWCXyKZhmHYywci9u2NoVhmgeyFv1PTczbtigtogC0pXaB3sH17KAQKAIAxhERx5OsAhEImrTL2Y6X6aCYB/wHQCAYjiMXWIy17nQMKoF2s6UYpX9LOkU3tZupCBQDOeABTV4ebkQ8Hy/UFzJYZwsBpoyDdWYqGgcYCiphGTl5A8AVhliX/Pn3A9nSGmmDnN+LB2CNPQbaFBDJM1Bloa4Deq8OpHOAtQ93JKcUqZLPEYvKAEDAAMr0BfqDnQDAgANV8ghUfAsBFcjmMUOscKMFIUnrApyZXt/QvXe+s53qeEfbT6obFQVKARQDaACUQgtAN4A6QBUAwBgLKGBExGgZa0saQqgoqSmJQ0qK5m29r/RBjEpvh61X68KDB3HbPaxWGEzuzt/2QCrdJLeW4liUPsQN9OYrehDdEZNZb1JKfLHvvgdFx6S47UZjvHt3iYvuh+7Cgh4dcq2KLYLZKLnLKSpmInEnz0a4G2f7BY6yRXv31Z860GgtW+PEZOZqQfQ+xYm1h077zaAy6xYNlvS+Bju2z70YWfK9LKWXwtYLkFxc311Sejluu0hy4UvBsMwkVwRMthPDRhPNP3sw4148aYvR6kl49GuDdG1lBMsqGNYQEmJMdGyoYmBoP+QXtBRynnJRSMtTStiBltwtZyL/wsGmAFsp6bRP35jfP39jGn9G7CeewXAJ1zuDO1f2s3GHd4bLo2ZwB9ujG1v8TIzvR+Ey/hpNB5fJItnEAou92PIftee155Kn5t1tDwwX86hp3MnOcnAHNc3b8Dk4WTbuvDquY+7ZQpZ4Ojf7nsgufABfXyDYiq2Y5Ra5yRdx9qJ28gaO3ySscPWu4vuHgjVJnPrNnvxNhfFU2V9G15v2N/szF9btXX/GBby7xq0C/naTzsLZtp5vUMRJMiq5qe3rKOw/P7HCU8kz8nwPKxPnB360lfOKpntE/P4Zoyvq1bl8YavAkD/Rx5pCI5LeXulIZkwMwzu7D3dhh7v9d7Guw8xYQwHIKhqvQ0sBs4CtXEm+jICtfd3y6ysvVaO+5vPcR4Antw+ftIg/vvnpJ6nXFrr3QJYBEH4Ao50AxuuakKNSFZ9VlhJYVAVNLbPBB2Ng+KR+wAsEiu0h7wRZfuQcA9FWHKUF4AKvV44MeMQxJY5znBHi5R7mZDQwsLP6jMUIinTYkKHWQCk1SD/xd86GRLnFiKW5RQRR5GheQRlRRrQgv4A0CVoaR5JbUEyKHBKDjOKDQZUE8OC9mCljpkyanDuHJMFB8gONym+3i3BLUhiwUBBL5ULi1km+QKyLZqJ1YXQnoAvg1U0lCQmhUbTd2DLSApAklmaA57S0uBTCuHF+QfB1GR5jKEjUuIR6x9/uHZSnEu1/pgASfkb/N78DAAA=) format('woff2')}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.roll{animation:roll 1.5s cubic-bezier(.16,1,.3,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.float{animation:float 5s ease-in-out infinite alternate}
+.drift{animation:drift 2.6s linear infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
+.dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 2.6s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes roll{from{transform:translateY(var(--from))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translate(4px,-10px) rotate(5deg)}}
+@keyframes drift{to{transform:translateX(var(--p))}}
+@keyframes ping{0%{opacity:.8;transform:scale(1)}80%,100%{opacity:0;transform:scale(3)}}
+@keyframes breathe{to{transform:scale(1.07)}}
+@keyframes dash{from{stroke-dashoffset:var(--len)}}
+@keyframes blink{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card0"><rect width="209" height="66" rx="33"/></clipPath></defs>
+<g transform="translate(8 8)">
+<rect class="fade" style="animation-delay:0s" x=".75" y=".75" width="207.5" height="64.5" rx="33" fill="#151518" stroke="#29292e" stroke-width="1.5"/>
+<g class="pop" style="animation-delay:0.20s"><circle cx="33" cy="33" r="21" fill="#f4f2ec"/><svg x="22" y="22" width="22" height="22" viewBox="0 0 24 24" style="color:#151518" fill="#151518"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg></g>
+<text class="up" style="animation-delay:0.05s" x="64" y="30" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="14" fill="#f4f2ec">Instagram</text>
+<text class="up" style="animation-delay:0.1s" x="64" y="47" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="9.5" fill="#6f6c66">@adi1yadeore</text>
 </g>
-<g class="wig" style="animation-delay:2.0s"><g><svg x="22" y="22" width="26" height="26" viewBox="0 0 24 24" style="color:#ffffff"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg></g></g><text class="up" style="animation-delay:0.05s" x="58" y="42" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#ffffff">Instagram</text><text class="up" style="animation-delay:0.10s" x="22" y="74" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">@adi1yadeore</text>
 </svg>

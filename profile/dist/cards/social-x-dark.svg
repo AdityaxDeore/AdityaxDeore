@@ -1,35 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="225" height="100" viewBox="0 0 225 100" role="img" aria-label="X">
-<title>X</title>
-<style>
-.up{animation:up .6s cubic-bezier(.2,.8,.2,1) both}
-.in{animation:in .5s ease-out both}
-.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
-.drop{transform-box:fill-box;transform-origin:center;animation:drop .7s cubic-bezier(.3,1.4,.5,1) both}
-.grow{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
-.sweep{transform-box:fill-box;transform-origin:left;animation:sweep .9s cubic-bezier(.2,.8,.2,1) both}
-.roll{animation:roll 1.4s cubic-bezier(.16,1,.3,1) both}
-.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
-.flick{transform-box:fill-box;transform-origin:bottom;animation:flick 1.6s ease-in-out infinite alternate}
-.march{animation:march 1.2s linear infinite}
-.bob{animation:bob 3.2s ease-in-out infinite alternate}
-.wig{transform-box:fill-box;transform-origin:center;animation:wig 4s ease-in-out infinite}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes in{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
-@keyframes drop{from{opacity:0;transform:translate(-8px,-14px) rotate(-6deg)}to{opacity:1;transform:none}}
-@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
-@keyframes sweep{from{transform:scaleX(0)}to{transform:none}}
-@keyframes roll{from{transform:translateY(var(--from))}to{transform:none}}
-@keyframes ping{0%{opacity:.7;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
-@keyframes flick{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.06) skewX(-3deg)}100%{transform:scale(1.04,.95) skewX(2deg)}}
-@keyframes march{from{transform:translateX(0)}to{transform:translateX(-16px)}}
-@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
-@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-9deg)}95%{transform:rotate(7deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<g class="drop">
-<rect x="9" y="9" width="210" height="85" rx="16" fill="#3a3a44"/>
-<rect x="5" y="5" width="210" height="85" rx="16" fill="#2c2c33" stroke="#3a3a44" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="82" viewBox="0 0 225 82" role="img" aria-label="X: @AdityaDeore2678">
+<title>X: @AdityaDeore2678</title>
+<style>@font-face{font-family:'PSans';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAMQABAAAAAABjAAAAK3AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbgRIcKAZgP1NUQVRaADQRCAp0gQQLBgABNgIkAwgEIAWEMgcgDAcbIgXIHoPjbomh/Hm0tghBTNbnI6LWyJ69vecAKgKFqLA8MBtFGtChj46PRBQy9u9qTTcEXAT6EF6K4+tqVFUVkANCR6pCQ/5TFk7cjMPE1wSONKEu3F4W2FzWBRThevBtj2uDPtnfg8m/U4mO2dGO7OjIJJNkNkcwBAh9NwPW6kHcsKmhA8xHZqJ+kJ+IYj6Qnx1FQZAjQkfQdJQzx6JBEMuh2SiAIKp+faJPFPQpxiNiBrntEpRA1oZkDjO8zG/QZVO8GdT6V3qQaJfUK9zduPLWq/Lo32kboKgIAGze0tgOu3bq6d0d5oO+b2WQR4C6v73HNEwRfRqMR8Bc+AsXY7O4HHDjhBvhcJBTV0f9uBJ4M4iRNYqSUoAgQpaWHiAoycUGhVQ5gCeaBlQg1s4Onb17BgGRjlGggIpgGrACgArItME5syN63/GbpNLXXl66+1nTmRnqe/P8nMZYfnws6ck0HQyeGQRFmeuceRvzfakT76U/qeMF/qTKrVHzZ6yl7psM43kfjQtLux2tR0lr40CZvdv/GgEgqNZt1Bgsw5yC/1QCFeD39fk7uOmD//C/dvwS9SMaBYRfGxOuOuCvtQ0/srQlqWn3LYNDsRvdbiQBAI1ghKcaqTTgTigck3zDxUjv4cZii83qw63lglCPSdp8OBwM2QRwBq4sOIeUGs5FNREuwTSwm1J0bBYSMCqoFjLKz2NcqgxhSLOIRjr+fq12HrMw7TABHmVC/CZ0w3i4uCG1ghBMVGJE7prbxniEBGllSJIiRap8Lh5IoqzFzZBtXIqxemD2bdo1apdfAbT1u8T5jYqG+LXlciFhM6LdTa20mk+zaHVww2ivD98iKsQLMw7RKhWHuIVExWhZuSFIWEyeZMlPpd3ixiQZ/7acHAwHxCTzJNs2BCw0vOEV5+t0LRNvAg==) format('woff2')}@font-face{font-family:'PMono';font-weight:500;src:url(data:font/woff2;base64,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) format('woff2')}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.roll{animation:roll 1.5s cubic-bezier(.16,1,.3,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.float{animation:float 5s ease-in-out infinite alternate}
+.drift{animation:drift 2.6s linear infinite}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.breathe{transform-box:fill-box;transform-origin:center;animation:breathe 5s ease-in-out infinite alternate}
+.dash{animation:dash 1.8s cubic-bezier(.2,.8,.2,1) both}
+.blink{animation:blink 2.6s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes roll{from{transform:translateY(var(--from))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translate(4px,-10px) rotate(5deg)}}
+@keyframes drift{to{transform:translateX(var(--p))}}
+@keyframes ping{0%{opacity:.8;transform:scale(1)}80%,100%{opacity:0;transform:scale(3)}}
+@keyframes breathe{to{transform:scale(1.07)}}
+@keyframes dash{from{stroke-dashoffset:var(--len)}}
+@keyframes blink{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="card0"><rect width="209" height="66" rx="33"/></clipPath></defs>
+<g transform="translate(8 8)">
+<rect class="fade" style="animation-delay:0s" x=".75" y=".75" width="207.5" height="64.5" rx="33" fill="#151518" stroke="#29292e" stroke-width="1.5"/>
+<g class="pop" style="animation-delay:0.15s"><circle cx="33" cy="33" r="21" fill="#f4f2ec"/><svg x="22" y="22" width="22" height="22" viewBox="0 0 24 24" style="color:#151518" fill="#151518"><path fill="currentColor" d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg></g>
+<text class="up" style="animation-delay:0.05s" x="64" y="30" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="14" fill="#f4f2ec">X</text>
+<text class="up" style="animation-delay:0.1s" x="64" y="47" font-family="'PMono',Consolas,monospace" font-weight="500" font-size="9.5" fill="#6f6c66">@AdityaDeore2678</text>
 </g>
-<g class="wig" style="animation-delay:1.5s"><g><svg x="22" y="22" width="26" height="26" viewBox="0 0 24 24" style="color:#ffffff"><path fill="currentColor" d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg></g></g><text class="up" style="animation-delay:0.05s" x="58" y="42" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#ffffff">X</text><text class="up" style="animation-delay:0.10s" x="22" y="74" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">@AdityaDeore2678</text>
 </svg>
