@@ -53,7 +53,7 @@
 <text class="fade" style="animation-delay:0.55s" x="109" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Mon</text>
 <rect class="grow" style="animation-delay:0.62s" x="141.0" y="336.0" width="44.0" height="100.0" rx="7" fill="#0e0e11" fill-opacity="1"/>
 <text class="fade" style="animation-delay:0.6s" x="163" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Tue</text>
-<rect class="grow" style="animation-delay:0.68s" x="195.0" y="348.6" width="44.0" height="87.4" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
+<rect class="grow" style="animation-delay:0.68s" x="195.0" y="348.5" width="44.0" height="87.5" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
 <text class="fade" style="animation-delay:0.65s" x="217" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Wed</text>
 <rect class="grow" style="animation-delay:0.74s" x="249.0" y="342.8" width="44.0" height="93.2" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
 <text class="fade" style="animation-delay:0.7s" x="271" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Thu</text>
