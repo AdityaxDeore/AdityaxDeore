@@ -53,13 +53,13 @@
 <text class="fade" style="animation-delay:0.55s" x="109" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Mon</text>
 <rect class="grow" style="animation-delay:0.62s" x="141.0" y="336.0" width="44.0" height="100.0" rx="7" fill="#0e0e11" fill-opacity="1"/>
 <text class="fade" style="animation-delay:0.6s" x="163" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Tue</text>
-<rect class="grow" style="animation-delay:0.68s" x="195.0" y="348.8" width="44.0" height="87.2" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
+<rect class="grow" style="animation-delay:0.68s" x="195.0" y="348.9" width="44.0" height="87.1" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
 <text class="fade" style="animation-delay:0.65s" x="217" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Wed</text>
 <rect class="grow" style="animation-delay:0.74s" x="249.0" y="341.9" width="44.0" height="94.1" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
 <text class="fade" style="animation-delay:0.7s" x="271" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Thu</text>
-<rect class="grow" style="animation-delay:0.80s" x="303.0" y="345.8" width="44.0" height="90.2" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
+<rect class="grow" style="animation-delay:0.80s" x="303.0" y="345.9" width="44.0" height="90.1" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
 <text class="fade" style="animation-delay:0.75s" x="325" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Fri</text>
-<rect class="grow" style="animation-delay:0.86s" x="357.0" y="339.1" width="44.0" height="96.9" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
+<rect class="grow" style="animation-delay:0.86s" x="357.0" y="338.3" width="44.0" height="97.7" rx="7" fill="#0e0e11" fill-opacity="0.24"/>
 <text class="fade" style="animation-delay:0.8s" x="379" y="456" font-family="'PSans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="11" fill="#0e0e11" text-anchor="middle">Sat</text>
 </g>
 </svg>
